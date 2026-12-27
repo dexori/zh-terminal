@@ -25,6 +25,8 @@ zh-agent "检查项目状态并运行测试"
 
 ## 先看一段演示
 
+<video controls poster="media/demo-poster.png" src="media/demo.mp4" width="960"></video>
+
 [播放 15 秒终端演示](media/demo.mp4)
 
 ![Demo poster](media/demo-poster.png)
