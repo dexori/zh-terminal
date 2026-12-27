@@ -1,6 +1,10 @@
 # User-specific state and local secrets
-state/
+state/*
+!state/
+!state/skills.sqlite3
 *.sqlite3
+!src/state/
+!src/state/skills.sqlite3
 *.db-wal
 *.db-shm
 .env

@@ -61,6 +61,8 @@ zh-agent "检查项目状态并运行测试"
 
 详细数据见 [Benchmark](docs/BENCHMARK.md)，架构见 [Architecture](docs/ARCHITECTURE.md)，发布计划见 [Launch guide](docs/LAUNCH.md)。
 
+想帮助项目扩大覆盖面，可以先看 [发布与引流执行方案](docs/GROWTH.md)，再提交一个脱敏失败问法。
+
 ## 安全与隐私
 
 默认使用 Codex `workspace-write` 沙箱和用户审批。公开版不包含用户学习数据库、终端历史、个人路径、API 凭据和旧版本备份。执行前请核对目标、路径和影响范围。

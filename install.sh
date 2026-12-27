@@ -7,6 +7,7 @@ STATE=$HOME/.local/state/zh-terminal
 mkdir -p "$BASE" "$AUTO" "$STATE"
 install -m 600 "$ROOT/src/v9.zsh" "$BASE/chinese-command.zsh"
 for f in "$ROOT"/src/*; do
+  [[ -f "$f" ]] || continue
   case "$f" in
     */v9.zsh|*/publish9.py|*/build9.py|*/tests9.py|*/verify9.py|*/validate82.py|*/agent9_test.py) continue;;
   esac
