@@ -7,7 +7,7 @@
 <rect x="300" y="100" width="230" height="105" class="box local"/>
 <text x="330" y="137" class="title">先看本机能否完成</text><text x="330" y="168" class="sub">现成命令 · 成功经验</text>
 <rect x="580" y="72" width="245" height="160" class="box agent"/>
-<text x="615" y="112" class="title">需要多步时交给 Codex</text><text x="615" y="145" class="sub">检查环境 · 执行 · 验证</text><text x="615" y="176" class="sub">出错后继续修复</text>
+<text x="615" y="112" class="title">需要多步时</text><text x="615" y="145" class="sub">交给 Codex Agent</text><text x="615" y="176" class="sub">检查 · 执行 · 验证 · 修复</text>
 <rect x="875" y="100" width="180" height="105" class="box stop"/>
 <text x="905" y="137" class="title">每一步都能停</text><text x="905" y="168" class="sub">确认后执行 · Ctrl-C</text>
 <path d="M250 152H300M530 152H580M825 152H875" stroke="#2563eb" stroke-width="3" marker-end="url(#a)"/>
