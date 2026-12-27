@@ -1,12 +1,5 @@
 # Demo video
 
-`demo.mp4` 是一段 15 秒的终端演示，依次展示本地命令、多步骤 Agent 任务和本地经验。画面使用演示目录，没有用户路径、历史记录或凭据。`demo.gif` 用于在 GitHub README 里直接预览。
+`demo.mp4` 是一段 17 秒的 macOS 终端录屏，使用本机的 zh-terminal 运行三句中文请求，并显示实际耗时。画面只保留终端窗口，没有用户路径、历史记录或凭据。`demo.gif` 是同一段录屏的网页预览版本。
 
-封面图是 `demo-poster.png`。视频由 `make_demo.swift` 生成，修改字幕后可以重新导出。
-
-```zsh
-swiftc make_demo.swift -o /tmp/make_zh_demo \\
-  -framework AVFoundation -framework CoreGraphics -framework CoreText \\
-  -framework ImageIO -framework UniformTypeIdentifiers
-/tmp/make_zh_demo demo.mp4 demo-poster.png demo.gif
-```
+封面图是 `demo-poster.png`。需要重新录制时，请使用 [真实终端录屏说明](../demo/REAL-RECORDING.md)。
