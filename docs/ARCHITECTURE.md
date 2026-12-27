@@ -1,4 +1,4 @@
-# Architecture
+# How it works
 
 ```mermaid
 flowchart LR
@@ -11,4 +11,4 @@ flowchart LR
   G --> C
 ```
 
-V1.0 的重点是把本地快速路径和 Codex 原生 Agent 组合起来。未知任务统一交给 Agent，避免维护两套云端单步协议。
+它的工作方式很直接。能用现成命令完成的请求留在本机，需要检查环境或连续执行几步的请求交给 Codex。成功执行的结果可以留在本机，下一次遇到相近说法时少走一步。

@@ -1,15 +1,15 @@
 # zh-terminal v1.0.0
 
-> 中文优先、本地优先、由 Codex Agent 接管复杂任务的 Zsh 终端助手。
+> 在终端里直接说中文。简单命令本机处理，复杂任务交给 Codex。
 
 [![Version](https://img.shields.io/badge/version-1.0.0-2563eb)](CHANGELOG.md) [![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE) [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Zsh-f59e0b)](docs/FAQ.md)
 
-**一句话介绍** 你用中文描述目标。已有能力在本地毫秒级响应，未知任务交给 Codex 原生 Agent，自主检查、规划、执行、验证和修复。
+你可以直接在终端里说“看一下当前 Git 分支”。能在本机完成的请求立即给出命令。安装、下载、修复这类需要连续几步的任务交给 Codex Agent 处理，执行成功后还能留下可复用的本地经验。
 
 ## 30 秒体验
 
 ```zsh
-git clone <your-repository-url>
+git clone https://github.com/dexori/zh-terminal.git
 cd zh-terminal
 ./install.sh
 source ~/.config/zsh/chinese-command.zsh
@@ -23,16 +23,22 @@ zh-agent "检查项目状态并运行测试"
 
 ![Architecture](docs/assets/architecture.svg)
 
+## 先看一段演示
+
+[播放 15 秒终端演示](media/demo.mp4)
+
+![Demo poster](media/demo-poster.png)
+
 ## 为什么做这个项目
 
-普通的自然语言终端工具通常只负责生成一条命令。zh-terminal 把本地快速匹配、个人执行经验和成熟 Agent 组合起来。常见任务不必等待模型，陌生任务可以继续交给 Agent，执行结果还能沉淀为下一次的本地经验。
+我不想每次把中文需求复制到聊天窗口，再把命令贴回终端。这个项目把两个步骤放回终端。熟悉的事情直接处理，需要检查环境或连续执行几步的事情交给 Codex。成功执行过的做法会留在本机，下一次可以少走一步。
 
 ## 核心能力
 
 - 中文输入后按 Tab 预览，回车执行
 - 本地主题库覆盖文件、Git、进程、Python、Conda、Docker、ROS、媒体等任务
 - 12,024 个主题组合和 601,200 条组合表达
-- 成功执行后沉淀个人经验，失败技能可停用
+- 成功执行后保留本地经验，失败技能可以停用
 - 本地无法确定的请求统一进入 Codex 原生 Agent
 - Agent 可以检查环境、调用工具、执行、验证和修复
 - 安装、删除、下载和配置变更保留审批
@@ -43,7 +49,7 @@ zh-agent "检查项目状态并运行测试"
 - 经常在 macOS 终端中使用中文描述任务的人
 - 需要把文件、Git、开发环境和工程工具串起来的人
 - 希望保留本地速度，同时拥有 Agent 多步骤执行的人
-- 想研究“真实执行反馈如何沉淀为本地能力”的开发者
+- 想看看一次成功执行怎样变成下次可复用经验的开发者
 
 ## 测试与边界
 

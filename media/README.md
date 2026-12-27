@@ -1,5 +1,12 @@
-# Video assets
+# Demo video
 
-这里保留开源演示视频的录制说明。V1.0 归档没有包含实际录屏文件，避免在未审阅画面前公开用户桌面内容。
+`demo.mp4` 是一段 15 秒的干净终端演示，依次展示本地命令、多步骤 Agent 任务和本地经验。画面使用演示目录，没有用户路径、历史记录或凭据。
 
-macOS 可以使用系统截屏工具录制，录制前请确认系统录屏权限和画面范围。建议视频内容使用 `demo/DEMO.md`，并在发布前人工检查字幕、路径和敏感信息。
+封面图是 `demo-poster.png`。视频由 `make_demo.swift` 生成，修改字幕后可以重新导出。
+
+```zsh
+swiftc make_demo.swift -o /tmp/make_zh_demo \\
+  -framework AVFoundation -framework CoreGraphics -framework CoreText \\
+  -framework ImageIO -framework UniformTypeIdentifiers
+/tmp/make_zh_demo demo.mp4 demo-poster.png
+```
