@@ -4,7 +4,7 @@
 
 ## 录制前
 
-新开一个终端窗口，进入一个没有私人文件的演示目录。推荐使用 `/tmp/zh-terminal-demo`。执行下面的准备命令：
+新开一个终端窗口，进入一个没有私人文件的演示目录。推荐使用 `/tmp/zh-terminal-demo`。仓库已经提供了准备和演示脚本 `demo/run-real-demo.zsh`，也可以手动执行下面的准备命令：
 
 ```zsh
 mkdir -p /tmp/zh-terminal-demo
@@ -20,7 +20,7 @@ clear
 
 ## 录制内容
 
-用 QuickTime Player 的“新建屏幕录制”，只框选终端窗口。每句输入之间停留一秒，让观众看清中文和命令。
+用 QuickTime Player 的“新建屏幕录制”，只框选终端窗口。运行 `zsh demo/run-real-demo.zsh`，每句输入之间停留一秒，让观众看清中文、命令和耗时。
 
 ```text
 看一下当前 Git 分支
@@ -30,8 +30,8 @@ clear
 
 建议画面顺序如下：
 
-1. 输入第一句，按 Tab 预览 `git branch --show-current`，回车执行
-2. 输入第二句，按 Tab 预览 `ls -lah`，回车执行
-3. 输入第三句，按 Tab 预览 `git status --short --branch`，回车执行
+1. 第一段展示 `git branch --show-current` 和本机耗时
+2. 第二段展示 `ls -lah` 和本机耗时
+3. 第三段展示 `git status --short --branch` 和本机耗时
 
 录制完成后检查画面里没有真实用户名、路径、终端历史或凭据。把文件命名为 `real-terminal-demo.mp4`，再替换 `media/demo.mp4` 和封面图。
