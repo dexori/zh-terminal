@@ -7,6 +7,7 @@ import UniformTypeIdentifiers
 
 let moviePath = CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : "media/demo.mp4"
 let posterPath = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "media/demo-poster.png"
+let gifPath = CommandLine.arguments.count > 3 ? CommandLine.arguments[3] : "media/demo.gif"
 let width = 1280
 let height = 720
 let fps: Int32 = 30
@@ -92,6 +93,34 @@ func writePNG(_ buffer: CVPixelBuffer, to path: String) {
     CGImageDestinationAddImage(dest, image, nil); CGImageDestinationFinalize(dest)
 }
 
+func makeSmallImage(_ buffer: CVPixelBuffer) -> CGImage? {
+    CVPixelBufferLockBaseAddress(buffer, [])
+    defer { CVPixelBufferUnlockBaseAddress(buffer, []) }
+    let ctx = CGContext(data: CVPixelBufferGetBaseAddress(buffer), width: width, height: height,
+                        bitsPerComponent: 8, bytesPerRow: CVPixelBufferGetBytesPerRow(buffer),
+                        space: CGColorSpaceCreateDeviceRGB(),
+                        bitmapInfo: CGImageAlphaInfo.premultipliedFirst.rawValue | CGBitmapInfo.byteOrder32Big.rawValue)!
+    guard let image = ctx.makeImage() else { return nil }
+    let smallWidth = 640
+    let smallHeight = 360
+    guard let small = CGContext(data: nil, width: smallWidth, height: smallHeight,
+                                bitsPerComponent: 8, bytesPerRow: smallWidth * 4,
+                                space: CGColorSpaceCreateDeviceRGB(),
+                                bitmapInfo: CGImageAlphaInfo.premultipliedFirst.rawValue | CGBitmapInfo.byteOrder32Big.rawValue) else { return nil }
+    small.interpolationQuality = .high
+    small.draw(image, in: CGRect(x: 0, y: 0, width: smallWidth, height: smallHeight))
+    return small.makeImage()
+}
+
+func writeGIF(_ frames: [CGImage], to path: String) {
+    guard !frames.isEmpty, let destination = CGImageDestinationCreateWithURL(URL(fileURLWithPath: path) as CFURL, UTType.gif.identifier as CFString, frames.count, nil) else { return }
+    let properties: [CFString: Any] = [kCGImagePropertyGIFDictionary: [kCGImagePropertyGIFLoopCount: 0]]
+    CGImageDestinationSetProperties(destination, properties as CFDictionary)
+    let frameProperties: [CFString: Any] = [kCGImagePropertyGIFDictionary: [kCGImagePropertyGIFDelayTime: 1.0 / 6.0]]
+    for frame in frames { CGImageDestinationAddImage(destination, frame, frameProperties as CFDictionary) }
+    CGImageDestinationFinalize(destination)
+}
+
 let outputURL = URL(fileURLWithPath: moviePath)
 try? FileManager.default.removeItem(at: outputURL)
 let writer = try AVAssetWriter(outputURL: outputURL, fileType: .mp4)
@@ -107,16 +136,20 @@ let adaptor = AVAssetWriterInputPixelBufferAdaptor(assetWriterInput: input, sour
     kCVPixelBufferWidthKey as String: width,
     kCVPixelBufferHeightKey as String: height
 ])
+var gifFrames: [CGImage] = []
 writer.add(input)
 writer.startWriting(); writer.startSession(atSourceTime: .zero)
 for i in 0..<totalFrames {
     while !input.isReadyForMoreMediaData { Thread.sleep(forTimeInterval: 0.002) }
     let frame = makeFrame(i)
     if i == 0 { writePNG(frame, to: posterPath) }
+    if i % 10 == 0, let image = makeSmallImage(frame) { gifFrames.append(image) }
     adaptor.append(frame, withPresentationTime: CMTime(value: CMTimeValue(i), timescale: fps))
 }
 input.markAsFinished()
 let group = DispatchGroup(); group.enter()
 writer.finishWriting { group.leave() }
 group.wait()
+try? FileManager.default.removeItem(at: URL(fileURLWithPath: gifPath))
+writeGIF(gifFrames, to: gifPath)
 print("wrote \(moviePath)")

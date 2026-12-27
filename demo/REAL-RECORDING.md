@@ -1,0 +1,37 @@
+# 真实终端录屏
+
+仓库里的 `media/demo.mp4` 是干净的示例动画。需要展示真实使用时，可以按下面的脚本录一段 18–20 秒的视频。画面来自本机终端，输入内容使用平时常见的中文说法，不需要配音。
+
+## 录制前
+
+新开一个终端窗口，进入一个没有私人文件的演示目录。推荐使用 `/tmp/zh-terminal-demo`。执行下面的准备命令：
+
+```zsh
+mkdir -p /tmp/zh-terminal-demo
+cd /tmp/zh-terminal-demo
+printf 'hello\n' > notes.txt
+printf 'print("hello")\n' > app.py
+git init -q
+git add .
+git -c user.name=Demo -c user.email=demo@example.invalid commit -qm 'demo files'
+source ~/.config/zsh/chinese-command.zsh
+clear
+```
+
+## 录制内容
+
+用 QuickTime Player 的“新建屏幕录制”，只框选终端窗口。每句输入之间停留一秒，让观众看清中文和命令。
+
+```text
+看一下当前 Git 分支
+当前目录有哪些文件
+查看当前 Git 状态
+```
+
+建议画面顺序如下：
+
+1. 输入第一句，按 Tab 预览 `git branch --show-current`，回车执行
+2. 输入第二句，按 Tab 预览 `ls -lah`，回车执行
+3. 输入第三句，按 Tab 预览 `git status --short --branch`，回车执行
+
+录制完成后检查画面里没有真实用户名、路径、终端历史或凭据。把文件命名为 `real-terminal-demo.mp4`，再替换 `media/demo.mp4` 和封面图。
