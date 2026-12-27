@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "zh-terminal"
+version: "1.0.0"
+date-released: 2026-12-27
+abstract: "A Chinese-first macOS Zsh assistant with local fast paths and Codex Agent routing."
+license: MIT

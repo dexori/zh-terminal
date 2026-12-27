@@ -1,0 +1,7 @@
+$ zh-agent "检查项目状态并运行测试"
+进入 Codex Agent 模式
+Agent · 正在判断下一步
+Agent · 计划 · 检查仓库状态 · 风险=read
+Agent · 执行结果 · 退出码=0
+Agent · 反馈 · 把结果交回 Codex，继续判断
+Agent · 流程完成 · 测试通过

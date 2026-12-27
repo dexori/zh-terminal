@@ -1,0 +1,2 @@
+$ zh-skills predict "查看当前 Git 分支"
+本地主题 · Git当前分支 · git branch --show-current
