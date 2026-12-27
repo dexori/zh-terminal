@@ -1,0 +1,12 @@
+# User-specific state and local secrets
+state/
+*.sqlite3
+*.db-wal
+*.db-shm
+.env
+.DS_Store
+# Local run logs
+*.log
+# Temporary generated prompts
+*.psv
+*.psv.meta

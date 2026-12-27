@@ -1,0 +1,95 @@
+Git自定义别名	帮我看看 Git 里都自定义了哪些别名。	git config --get-regexp '^alias\.'	-	-
+当前目录含子目录 大于100MB的压缩归档 · 最近修改的10个	帮我从当前目录和所有子目录里找出超过100MB的压缩包，列出最近修改的10个。	zh-report files archive newest --filter big	-	zh-report files archive newest --filter big
+当前目录含子目录 最近7天修改过的配置文件 · 平均大小	算一下当前目录和所有子目录里近7天改过的配置文件平均有多大。	zh-report files config avg --filter week	-	zh-report files config avg --filter week
+当前目录含子目录 大于100MB的笔记文档 · 按目录统计数量	当前目录和各级子目录里，超过100MB的笔记文档每个目录各有多少份？	zh-report files note dirs --filter big	-	zh-report files note dirs --filter big
+当前目录含子目录 文件名隐藏的笔记文档 · 最大的10个	从当前目录及其子目录中找出文件名以点开头的笔记文档，列出体积最大的10个。	zh-report files note largest --filter hidden	-	-
+CPU超过10%的当前用户进程 · CPU使用率合计	我这个用户的进程里，CPU占用超过10%的加起来占了多少CPU？	zh-report ps mine cpu --filter busy	-	zh-report ps mine cpu --filter busy
+Git当前分支今天的提交 · 总数	今天 Git 当前分支上一共有多少次提交？	zh-report git head count --filter today	-	zh-report git head count --filter today
+当前目录含子目录 文件名隐藏的word文档 · 按目录统计数量	帮我统计一下当前目录及各级子目录中，每个目录有多少个文件名隐藏的Word文档。	zh-report files word dirs --filter hidden	-	-
+Git所有分支今年的提交 · 按天统计次数	把 Git 所有分支今年的提交按日期汇总一下，看看每天各有几次。	zh-report git all days --filter year	-	zh-report git all days --filter year
+CPU超过10%的当前用户进程 · CPU前十名	把我当前账号下CPU使用率超过10%的进程按CPU占用从高到低列出前10名。	zh-report ps mine cputop --filter busy	-	-
+当前目录含子目录 rust源码 · 按目录统计数量	查查当前目录和各级子目录里每个目录分别有多少个 Rust 源码文件。	zh-report files rust dirs	-	zh-report files rust dirs
+本机设置的网络位置	这台电脑上配置了哪些网络位置？	networksetup -listlocations	-	-
+休眠进程 · 按父进程分组计数	把处于休眠状态的进程按父进程分组，数数每组有多少个。	zh-report ps sleep parents	-	-
+当前目录含子目录 电子表格 · 按目录统计数量	看看当前目录和下面所有子目录里各有多少个电子表格文件。	zh-report files table dirs	find . -mindepth 1 -type d -print0 | tr -cd '\000' | wc -c	-
+Jupyter各目录路径	我想看看 Jupyter 用到的各个目录的路径。	jupyter --paths	-	-
+当前目录含子目录 最近7天修改过的字体 · 平均大小	当前目录及其子目录里，最近7天改过的字体文件平均有多大？	zh-report files fonts avg --filter week	-	-
+当前目录含子目录 配置文件 · 最小的10个	当前目录连同所有子目录里的配置文件，最小的10个是哪些？	zh-report files config smallest	-	zh-report files config smallest
+当前目录含子目录 最近一天修改过的仿真场景 · 最近修改的10个	从当前目录和各级子目录中找出最近一天改过的仿真场景文件，按修改时间从新到旧列出前10个。	zh-report files scene newest --filter day	-	-
+Git本地分支合并提交 · 总数	帮我统计一下 Git 各个本地分支上总共有多少次合并提交。	zh-report git local count --filter merge	-	zh-report git local count --filter merge
+kubectl客户端版本	帮我查一下kubectl客户端的版本号。	kubectl version --client	-	-
+Git当前分支非合并提交 · 按作者计数	看看 Git 当前分支上每位作者分别做了多少次非合并提交。	zh-report git head authors --filter plain	-	-
+Git所有分支今天的提交 · 按星期几统计	把Git所有分支今天的提交按星期几分组，看看各有多少次。	zh-report git all weekdays --filter today	-	zh-report git all weekdays --filter today
+当前目录含子目录 空的视频 · 最近修改的10个	在当前目录及所有子目录里找出大小为零的视频文件，把最近改动的10个列出来。	zh-report files video newest --filter empty	-	zh-report files video newest --filter empty
+root进程 · 按状态分组统计	看看root用户的进程在每种状态下各有多少个。	zh-report ps root states	-	-
+Git所有分支非合并提交 · 按星期几统计	汇总 Git 所有分支的非合并提交，看看周一到周日各有多少次。	zh-report git all weekdays --filter plain	-	zh-report git all weekdays --filter plain
+当前目录含子目录 三维网格 · 按目录汇总大小	帮我算算当前目录和各级子目录里，每个目录下的三维网格文件总共占多大空间。	zh-report files mesh usage	du -sh .	-
+当前目录含子目录 文件名隐藏的视频 · 数量	当前目录和下级所有目录里一共有多少个文件名以点开头的视频文件？	zh-report files video count --filter hidden	-	-
+当前目录含子目录 大于100MB的纯文本 · 数量	当前目录连同所有子目录一共有多少个大于100MB的纯文本文件？	zh-report files text count --filter big	-	-
+当前环境所有包及渠道	列一下当前环境里的所有包，顺便标出每个包来自哪个渠道。	conda list --show-channel-urls	-	-
+Homebrew已装包摘要	给我看一下Homebrew已安装软件包的概要信息。	brew info --installed	brew list	brew list
+CPU超过10%的系统进程 · CPU前十名	系统里 CPU 占用率超过10%的进程中，占用 CPU 最多的前10个是哪些？	zh-report ps all cputop --filter busy	-	zh-report ps all cputop --filter busy
+常驻内存超过100M的系统进程 · 明细	列出常驻内存占用超过100M的系统进程的详细信息。	zh-report ps all list --filter heavy	-	-
+当前目录含子目录 文件名隐藏的pdf文件 · 最小的10个	帮我从当前目录和各级子目录中挑出文件名以点开头的 PDF 文件里最小的10个。	zh-report files pdf smallest --filter hidden	-	-
+Python编译选项	帮我看看Python编译时用了哪些选项。	python3-config --cflags	-	-
+当前目录含子目录 最近7天修改过的swift源码 · 按目录统计数量	当前目录及其子目录里，最近7天改过的 Swift 源码文件每个目录各有几个？	zh-report files swift dirs --filter week	-	-
+Git当前分支最近7天的提交 · 按年份统计次数	Git当前分支最近7天的提交按年份分开算，每年各有多少次？	zh-report git head years --filter recent	-	zh-report git head years --filter recent
+Git当前分支最近7天的提交 · 按小时统计	把 Git 当前分支近7天的提交按小时分组，统计每个小时的提交次数。	zh-report git head hours --filter recent	-	zh-report git head hours --filter recent
+Git当前分支非合并提交 · 作者人数	Git当前分支上排除合并提交后，一共有多少位不同的提交作者？	zh-report git head people --filter plain	-	zh-report git head people --filter plain
+当前目录含子目录 文件名隐藏的json数据 · 总大小	当前目录及所有子目录里那些文件名隐藏的JSON数据文件加起来有多大？	zh-report files json size --filter hidden	-	-
+Git本地分支今年的提交 · 按天统计次数	Git 所有本地分支今年每天分别有多少次提交？	zh-report git local days --filter year	-	zh-report git local days --filter year
+当前目录含子目录 最近一天修改过的三维网格 · 平均大小	帮我算一下当前目录和各级子目录中最近一天修改过的三维网格文件的平均大小。	zh-report files mesh avg --filter day	-	zh-report files mesh avg --filter day
+Git所有分支最近7天的提交 · 按月份统计次数	把 Git 所有分支近7天的提交按月份归一下类，算算每月各有几次。	zh-report git all months --filter recent	-	-
+Conda明确安装的包	帮我查一下 Conda 里有哪些包是明确指定安装的。	conda env export --from-history	-	-
+Git所有分支今天的提交 · 作者人数	今天在Git所有分支上提交过代码的作者去重后有多少人？	zh-report git all people --filter today	-	-
+当前目录含子目录 pytorch权重 · 按目录统计数量	看看当前目录和所有子目录中，各个目录分别存了多少个 PyTorch 权重文件。	zh-report files pytorch dirs	-	-
+CPU超过10%的其他用户进程 · CPU使用率合计	除了我以外，其他用户那些CPU占用超过10%的进程合计用了多少CPU？	zh-report ps other cpu --filter busy	-	-
+CPU超过10%的当前用户进程 · 按程序汇总内存	把我名下 CPU 占用率超过10%的进程挑出来，按程序汇总它们占用的内存。	zh-report ps mine progusage --filter busy	-	-
+Git所有分支今年的提交 · 活跃天数	今年Git所有分支合起来有多少天发生过提交？	zh-report git all active --filter year	-	-
+本机所有Conda环境	这台机器上有哪些 Conda 环境，全部列给我看看。	conda env list	-	-
+Homebrew可自动移除的依赖预览	帮我预览一下Homebrew可以自动清理掉哪些依赖，先别实际删除。	brew autoremove --dry-run	-	-
+系统进程 · 常驻内存合计	帮我算算系统里所有进程的常驻内存加起来有多少。	zh-report ps all rss	ps -axo pid,ppid,%cpu,%mem,comm	zh-report ps all rss
+常驻内存超过100M的运行状态的进程 · 按程序名计数	把正在运行且常驻内存超过100M的进程按程序名分组，数数每个程序有几个进程。	zh-report ps run programs --filter heavy	-	-
+运行状态的进程 · CPU前十名	正在运行的进程里，CPU 占用率排前10的是哪些？	zh-report ps run cputop	-	-
+uv依赖冲突检查	用uv帮我检查一下依赖之间有没有冲突。	uv pip check	-	-
+Homebrew下载缓存路径	Homebrew 下载的文件都缓存在哪个路径下？	brew --cache	-	-
+Docker仅运行的容器编号	只给我列出Docker里正在运行的容器ID。	docker ps -q	-	-
+当前目录含子目录 swift源码 · 数量	数一下当前目录及其所有子目录中共有多少个 Swift 源码文件。	zh-report files swift count	-	-
+Git所有分支所有提交 · 活跃天数	算上Git所有分支的全部提交记录，一共有多少个不同的日期有过提交？	zh-report git all active	-	zh-report git all active
+Git已删除未暂存的文件名	列出 Git 里已经删除但还没暂存删除操作的文件名。	git ls-files --deleted	-	-
+当前目录含子目录 最近一天修改过的rust源码 · 最小的10个	当前目录和所有子目录中，最近一天改过的Rust源码文件里最小的10个是哪些？	zh-report files rust smallest --filter day	-	zh-report files rust smallest --filter day
+Git所有分支最近7天的提交 · 最近一次	查一下 Git 所有分支近7天的提交中，最新的一次是哪次。	zh-report git all last --filter recent	-	zh-report git all last --filter recent
+Git本地分支非合并提交 · 最早一次	帮我找出Git所有本地分支中最早的一次非合并提交。	zh-report git local first --filter plain	-	zh-report git local first --filter plain
+当前目录含子目录 非空的字体 · 平均大小	当前目录和各级子目录里的非空字体文件平均有多大？	zh-report files fonts avg --filter nonempty	-	zh-report files fonts avg --filter nonempty
+已安装的Xcode平台列表	列一下已经安装的Xcode平台有哪些。	xcodebuild -showsdks	-	-
+当前目录含子目录 空的python源码 · 按扩展名统计数量	找出当前目录及子目录里大小为零的 Python 源码文件，按扩展名分别统计个数。	zh-report files python ext --filter empty	-	zh-report files python ext --filter empty
+Git所有分支非合并提交 · 按天统计次数	把Git所有分支的合并提交排除掉，统计每天剩下多少次提交。	zh-report git all days --filter plain	-	-
+当前目录含子目录 非空的json数据 · 按目录汇总大小	看看当前目录及各级子目录中，每个目录下非空的JSON数据文件合计有多大。	zh-report files json usage --filter nonempty	-	-
+当前目录含子目录 大于100MB的三维模型 · 最小的10个	在当前目录及所有子目录中，找出大于100MB的三维模型文件里体积最小的10个。	zh-report files model smallest --filter big	-	zh-report files model smallest --filter big
+CPU超过10%的僵尸进程 · 总数	CPU使用率超过10%的僵尸进程一共有几个？	zh-report ps zombie count --filter busy	-	zh-report ps zombie count --filter busy
+Git所有分支非合并提交 · 按小时统计	统计一下 Git 所有分支的非合并提交在一天中各个小时分别有多少次。	zh-report git all hours --filter plain	-	-
+运行状态的进程 · 按用户汇总内存	只看处于运行状态的进程，帮我算算每个用户总共占用了多少内存。	zh-report ps run userusage	-	zh-report ps run userusage
+Compose服务名称列表	把 Compose 里的服务名称都列出来。	docker compose config --services	-	-
+常驻内存超过100M的运行状态的进程 · 按父进程分组计数	把常驻内存超过100M且正在运行的进程按父进程归类，看看每个父进程下有多少个符合条件的进程。	zh-report ps run parents --filter heavy	-	-
+Git所有分支合并提交 · 按作者计数	Git 所有分支上的合并提交，每位作者分别有多少次？	zh-report git all authors --filter merge	-	zh-report git all authors --filter merge
+常驻内存超过100M的当前用户进程 · CPU前十名	我当前账号下常驻内存超过100M的进程中，CPU占用最高的10个是哪些？	zh-report ps mine cputop --filter heavy	-	-
+Git所有分支今年的提交 · 按作者计数	帮我算算今年每位作者在 Git 所有分支上各提交了多少次。	zh-report git all authors --filter year	-	zh-report git all authors --filter year
+本机WiFi硬件端口	帮我查查这台电脑的WiFi硬件端口。	networksetup -listallhardwareports	networksetup -listallhardwareports	networksetup -listallhardwareports
+当前目录含子目录 编译产物 · 总大小	当前目录连同各级子目录里的编译产物一共占了多大空间？	zh-report files build size	du -hd 1 .	zh-report files build size
+当前目录含子目录 最近7天修改过的三维网格 · 按目录统计数量	当前目录和下面各级子目录里，最近7天修改过的三维网格文件每个目录各有多少个？	zh-report files mesh dirs --filter week	-	-
+Git所有分支最近7天的提交 · 按星期几统计	看看 Git 所有分支近7天的提交按星期几来分，每个星期几各有多少次。	zh-report git all weekdays --filter recent	-	zh-report git all weekdays --filter recent
+Maven版本	看看Maven的版本号是多少。	mvn --version	-	-
+其他用户进程 · 按父进程分组计数	把其他用户名下的进程按父进程分组，统计各组的进程数。	zh-report ps other parents	-	-
+CPU超过10%的系统进程 · 按程序汇总内存	把CPU使用率超过10%的系统进程按程序分组，算出每个程序的内存占用总量。	zh-report ps all progusage --filter busy	-	-
+Git本地分支所有提交 · 作者人数	Git 所有本地分支的全部提交里，一共有多少位不同的作者？	zh-report git local people	-	zh-report git local people
+当前用户进程 · 按状态分组统计	我当前账号下的进程按状态分开统计，各有多少个？	zh-report ps mine states	-	-
+Git当前分支合并提交 · 活跃天数	Git 当前分支上有过合并提交的日子总共有多少天？	zh-report git head active --filter merge	-	-
+当前目录含子目录 大于100MB的日志文件 · 最近修改的10个	从当前目录及所有子目录里超过100MB的日志文件中，挑出最近更新的10个。	zh-report files log newest --filter big	-	-
+ROS2话题名称和类型	帮我列一下 ROS2 的所有话题名称和对应的类型。	ros2 topic list -t	-	-
+Git所有分支所有提交 · 按小时统计	把Git所有分支的全部提交按一天中的小时分组，统计各小时的提交次数。	zh-report git all hours	-	-
+当前目录含子目录 最近一天修改过的pdf文件 · 平均大小	算算当前目录和所有子目录中最近一天改过的 PDF 文件平均有多大。	zh-report files pdf avg --filter day	-	zh-report files pdf avg --filter day
+当前目录含子目录 非空的日志文件 · 平均大小	当前目录及其各级子目录中的非空日志文件平均有多大？	zh-report files log avg --filter nonempty	-	-
+当前目录含子目录 字体 · 最小的10个	帮我找出当前目录和所有子目录里体积最小的10个字体文件。	zh-report files fonts smallest	-	zh-report files fonts smallest
+常驻内存超过100M的僵尸进程 · 按程序名计数	筛出常驻内存超过100M的僵尸进程，看看每个程序名下各有多少个。	zh-report ps zombie programs --filter heavy	-	-
+当前目录含子目录 文件名隐藏的机械设计图 · 总大小	算一下当前目录及各级子目录里所有文件名隐藏的机械设计图总共占多少空间。	zh-report files cad size --filter hidden	-	-
+系统进程 · 总数	这台机器上一共有多少个系统进程？	zh-report ps all count	sw_vers	sw_vers

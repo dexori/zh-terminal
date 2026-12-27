@@ -1,0 +1,179 @@
+Python · pip依赖冲突检查  python3 -m pip check
+Python · Python3解释器路径  whence -p -- python3
+Python · Python3模块搜索路径  python3 -m site
+Python · Python3用户包目录  python3 -m site --user-site
+Python · Python3用户安装根目录  python3 -m site --user-base
+Python · Python3支持的wheel标签  python3 -m pip debug --verbose
+Python · pip过期包列表  python3 -m pip list --outdated
+Python · pip顶层包列表  python3 -m pip list --not-required
+Python · pip可编辑安装包  python3 -m pip list --editable
+Python · pip环境依赖报告  python3 -m pip inspect --local
+Python · Python编译选项  python3-config --cflags
+Python · Python链接参数  python3-config --ldflags
+Python · Jupyter内核清单  jupyter kernelspec list
+Python · Jupyter各目录路径  jupyter --paths
+Python · Conda配置来源  conda config --show-sources
+Python · Conda环境修订历史  conda list --revisions
+Python · Conda明确安装的包  conda env export --from-history
+Python · 当前环境所有包及渠道  conda list --show-channel-urls
+Python · uv依赖冲突检查  uv pip check
+Python · uv已装包清单  uv pip list
+Python · uv已装包依赖树  uv pip tree
+Python · uv全局工具清单  uv tool list
+Python · uv管理的Python安装路径  uv python dir
+Python · poetry依赖树  poetry show --tree
+Python · pipx已装工具  pipx list
+Python · pyenv当前版本来源  pyenv version
+Python · pyenv安装根目录  pyenv root
+软件 · Homebrew配置概览  brew config
+软件 · Homebrew自检  brew doctor
+软件 · Homebrew缺少的依赖  brew missing
+软件 · brew服务清单  brew services list
+软件 · brew安装统计开关状态  brew analytics state
+软件 · brew清理预演  brew cleanup -n
+软件 · brew过期的命令行包  brew outdated --formula
+软件 · brew过期的图形应用  brew outdated --cask
+软件 · brew锁定的包  brew list --pinned
+软件 · Homebrew下载缓存路径  brew --cache
+软件 · Homebrew已装包摘要  brew info --installed
+软件 · Homebrew可自动移除的依赖预览  brew autoremove --dry-run
+软件 · Homebrew当前仓库列表  brew tap
+Node · npm本地依赖树  npm list --offline --ignore-scripts --all
+Node · npm顶层项目依赖  npm list --offline --ignore-scripts --depth=0
+Node · npm全局包列表  npm list -g --depth=0 --offline --ignore-scripts
+Node · npm项目根路径  npm prefix
+Node · npm全局安装前缀路径  npm prefix -g
+Node · npm当前软件源  npm config get registry
+Node · npm项目脚本清单  npm pkg get scripts
+Node · npm项目名称和版本  npm pkg get name version
+Node · npm生产依赖清单  npm list --omit=dev --depth=0 --offline --ignore-scripts
+Node · pnpm仓库路径  pnpm store path
+Node · pnpm已安装顶层包  pnpm list --depth 0
+Node · pnpm依赖树  pnpm list --depth Infinity
+Node · Yarn版本  yarn --version
+Git · Git暂存区改动统计  git --no-pager diff --cached --stat
+Git · Git工作区改动统计  git --no-pager diff --stat
+Git · Git工作区空白错误  git --no-pager diff --check
+Git · Git暂存区空白错误  git --no-pager diff --cached --check
+Git · Git远程仓库地址  git remote -v
+Git · Git未跟踪文件列表  git ls-files --others --exclude-standard
+Git · Git忽略的未跟踪文件  git ls-files --others --ignored --exclude-standard
+Git · Git已删除未暂存的文件名  git ls-files --deleted
+Git · Git冲突文件和阶段  git ls-files --unmerged
+Git · Git当前分支上游名称  git rev-parse --abbrev-ref --symbolic-full-name @{u}
+Git · Git当前分支领先和落后数量  git rev-list --left-right --count HEAD...@{u}
+Git · Git本地分支数  git branch --list | wc -l
+Git · Git仓库所有工作树  git worktree list
+Git · Git工作树根目录  git rev-parse --show-toplevel
+Git · Git所有分支最后提交日期  git --no-pager branch -a --format='%(refname:short) %(committerdate:iso8601)'
+Git · Git最近修改的本地分支  git --no-pager branch --sort=-committerdate
+Git · Git本地配置项名称  git config --local --name-only --list
+Git · Git全局配置项名称  git config --global --name-only --list
+Git · Git自定义别名  git config --get-regexp '^alias\.'
+Git · Git当前工作区改动文件和状态  git --no-pager diff --name-status
+Git · Git暂存区文件和状态  git --no-pager diff --cached --name-status
+Git · Git贮藏记录清单  git --no-pager stash list
+Git · Git最近一次贮藏改动摘要  git --no-pager stash show --stat
+Git · Git引用变动记录  git --no-pager reflog -n 20
+Git · Git最近提交包含的改动  git --no-pager show --stat HEAD
+Git · Git最近的标签  git describe --tags --abbrev=0
+Git · Git指向当前提交的标签  git tag --points-at HEAD
+Git · Git未合并的本地分支  git --no-pager branch --no-merged
+Git · Git本地大文件跟踪清单  git lfs ls-files
+Git · Git稀疏检出目录  git sparse-checkout list
+开发 · Go工作区根目录  go env GOPATH
+开发 · Go模块缓存位置  go env GOMODCACHE
+开发 · Go当前模块描述文件  go env GOMOD
+开发 · Rust工具链列表  rustup toolchain list
+开发 · Rust已装目标平台  rustup target list --installed
+开发 · Rust已装组件  rustup component list --installed
+开发 · Rust当前工具链概况  rustup show
+开发 · Cargo已装工具清单  cargo install --list
+开发 · Rust项目离线依赖树  cargo tree --frozen
+开发 · CMake支持的平台和功能  cmake -E capabilities
+开发 · CMake配置预设  cmake --list-presets
+开发 · 当前Xcode开发目录  xcode-select -p
+开发 · iOS可用模拟器  xcrun simctl list devices available
+开发 · 已安装的Xcode平台列表  xcodebuild -showsdks
+开发 · 当前Swift目标信息  swift -print-target-info
+开发 · Clang头文件资源目录  clang -print-resource-dir
+开发 · Java虚拟机安装位置  /usr/libexec/java_home -V
+开发 · Gradle版本  gradle --version
+开发 · Maven版本  mvn --version
+开发 · Homebrew的pkgconfig库清单  pkg-config --list-all
+容器 · Docker仅运行的容器编号  docker ps -q
+容器 · Docker已退出的容器  docker ps -a --filter status=exited
+容器 · Docker未打标签的悬空镜像  docker image ls --filter dangling=true
+容器 · Docker未使用的数据卷  docker volume ls --filter dangling=true
+容器 · Docker容器资源快照  docker stats --no-stream
+容器 · Docker构建缓存用量  docker buildx du
+容器 · Docker上下文列表  docker context ls
+容器 · Docker磁盘详细使用情况  docker system df -v
+容器 · Docker客户端和服务端版本  docker version
+容器 · Compose服务名称列表  docker compose config --services
+容器 · Compose项目所用镜像  docker compose config --images
+容器 · Podman容器列表  podman ps -a
+容器 · Podman所有本地镜像  podman images
+容器 · Podman磁盘占用  podman system df
+容器 · Kubernetes上下文清单  kubectl config get-contexts
+容器 · kubectl客户端版本  kubectl version --client
+容器 · Helm仓库列表  helm repo list
+机器人 · ROS2可用软件包清单  ros2 pkg list
+机器人 · ROS2节点列表  ros2 node list
+机器人 · ROS2话题名称和类型  ros2 topic list -t
+机器人 · ROS2服务名称和类型  ros2 service list -t
+机器人 · ROS2动作清单  ros2 action list -t
+机器人 · ROS2可用接口清单  ros2 interface list
+机器人 · ROS2系统诊断报告  ros2 doctor --report
+机器人 · ROS1话题列表  rostopic list
+机器人 · ROS1节点列表  rosnode list
+机器人 · ROS包清单文件列表  find . -type f -name package.xml
+机器人 · ROS2启动文件  find . -type f -name '*.launch.py'
+机器人 · 当前项目CMake清单  find . -type f -name CMakeLists.txt
+机器人 · 当前目录Python项目配置  find . -type f -name pyproject.toml
+机器人 · 项目依赖清单requirements  find . -type f -name 'requirements*.txt'
+机器人 · 当前目录Jupyter笔记本  find . -type f -name '*.ipynb'
+AI · PyTorch安装信息  python3 -m pip show torch
+AI · MuJoCo安装信息  python3 -m pip show mujoco
+AI · 本地Ollama模型列表  ollama list
+AI · Ollama内存中的模型  ollama ps
+AI · HuggingFace模型缓存清单  hf cache ls
+AI · 当前环境机器学习核心库版本  python3 -m pip show torch torchvision transformers mlx numpy
+AI · 模型配置文件列表  find . -type f -name config.json
+AI · 分词器配置清单  find . -type f -name tokenizer_config.json
+AI · 本机显示芯片和显存  system_profiler SPDisplaysDataType
+媒体 · ffmpeg可用编码器  ffmpeg -hide_banner -encoders
+媒体 · ffmpeg可用解码器  ffmpeg -hide_banner -decoders
+媒体 · ffmpeg支持的媒体格式  ffmpeg -hide_banner -formats
+媒体 · ffmpeg可用滤镜  ffmpeg -hide_banner -filters
+媒体 · ffmpeg硬件加速方式  ffmpeg -hide_banner -hwaccels
+媒体 · macOS支持的图像格式  sips --formats
+媒体 · macOS音频转换支持的格式  afconvert -hf
+媒体 · ImageMagick可用格式  magick -list format
+系统 · 当前用户主组名称  id -gn
+系统 · 当前用户的组名称清单  id -Gn
+系统 · 系统资源限制  ulimit -a
+系统 · 终端宽度列数  tput cols
+系统 · 终端行数  tput lines
+系统 · Mac系统数字版本  sw_vers -productVersion
+系统 · macOS构建号  sw_vers -buildVersion
+系统 · 本机CPU逻辑核心数量  sysctl -n hw.logicalcpu
+系统 · 本机CPU物理核心数量  sysctl -n hw.physicalcpu
+系统 · 本机内存总字节数  sysctl -n hw.memsize
+系统 · 本机CPU品牌型号  sysctl -n machdep.cpu.brand_string
+系统 · 当前进程总数  ps -A -o pid= | wc -l
+系统 · 电源管理唤醒事件  pmset -g sched
+系统 · 电池循环次数和容量  system_profiler SPPowerDataType
+系统 · 本机所有Conda环境  conda env list
+系统 · 本机设置的网络位置  networksetup -listlocations
+系统 · 本机系统代理设置  scutil --proxy
+系统 · 本机网络可达性状态  scutil --nwi
+系统 · 本机WiFi硬件端口  networksetup -listallhardwareports
+系统 · 启动磁盘信息  diskutil info /
+系统 · 本地卷快照  diskutil apfs listSnapshots /
+系统 · Time Machine备份状态  tmutil status
+系统 · 声音输入输出设备  system_profiler SPAudioDataType
+系统 · 蓝牙设备信息  system_profiler SPBluetoothDataType
+系统 · 当前已加载的系统扩展  systemextensionsctl list
+系统 · 本机安装的应用商店应用  mas list
+系统 · 当前目录一级子目录  find . -mindepth 1 -maxdepth 1 -type d

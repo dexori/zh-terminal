@@ -1,0 +1,1502 @@
+{
+ "dns": [
+  "DNS配置",
+  "scutil --dns"
+ ],
+ "proxy": [
+  "系统代理",
+  "scutil --proxy"
+ ],
+ "gateway": [
+  "默认网关",
+  "route -n get default"
+ ],
+ "routes": [
+  "路由表",
+  "netstat -rn"
+ ],
+ "adapters": [
+  "网卡列表",
+  "networksetup -listallhardwareports"
+ ],
+ "traffic": [
+  "网卡流量统计",
+  "netstat -ibn"
+ ],
+ "wifi": [
+  "网卡硬件地址",
+  "ifconfig | awk '/^[^[:space:]]/ {n=$1} $1==\"ether\" {print n,$2}'"
+ ],
+ "vpn": [
+  "VPN列表",
+  "scutil --nc list"
+ ],
+ "power": [
+  "电池健康度",
+  "system_profiler SPPowerDataType"
+ ],
+ "screens": [
+  "显示器信息",
+  "system_profiler SPDisplaysDataType"
+ ],
+ "audio": [
+  "音频设备列表",
+  "system_profiler SPAudioDataType"
+ ],
+ "usb": [
+  "USB设备清单",
+  "system_profiler SPUSBHostDataType"
+ ],
+ "camera": [
+  "摄像头列表",
+  "system_profiler SPCameraDataType"
+ ],
+ "bluetooth": [
+  "蓝牙状态",
+  "system_profiler SPBluetoothDataType"
+ ],
+ "logical": [
+  "逻辑核心数",
+  "sysctl -n hw.logicalcpu"
+ ],
+ "disks": [
+  "磁盘列表",
+  "diskutil list"
+ ],
+ "sleep": [
+  "电源管理配置",
+  "pmset -g custom"
+ ],
+ "awake": [
+  "阻止睡眠的进程",
+  "pmset -g assertions"
+ ],
+ "backups": [
+  "时光机器备份进度",
+  "tmutil status"
+ ],
+ "snapshots": [
+  "本地快照列表",
+  "tmutil listlocalsnapshots /"
+ ],
+ "tasks": [
+  "系统进程列表",
+  "ps -axo pid,ppid,%cpu,%mem,comm"
+ ],
+ "cpuheavy": [
+  "CPU进程排行",
+  "ps -axo %cpu,pid,comm | sort -nr | head -n 10"
+ ],
+ "memheavy": [
+  "内存进程排行",
+  "ps -axo rss,pid,comm | sort -nr | head -n 10"
+ ],
+ "swap": [
+  "交换空间占用",
+  "sysctl vm.swapusage"
+ ],
+ "syspath": [
+  "PATH环境变量",
+  "print -l -- \"${path[@]}\""
+ ],
+ "shell": [
+  "当前shell名称",
+  "ps -p $$ -o comm="
+ ],
+ "locale": [
+  "终端区域设置",
+  "locale"
+ ],
+ "devdir": [
+  "开发者目录",
+  "xcode-select -p"
+ ],
+ "sdk": [
+  "macOS SDK路径",
+  "xcrun --show-sdk-path"
+ ],
+ "pythonbin": [
+  "Python解释器位置",
+  "python3 -I -S -c 'import sys; print(sys.executable)'"
+ ],
+ "pipcheck": [
+  "pip依赖冲突",
+  "python -m pip check --disable-pip-version-check"
+ ],
+ "npmglobal": [
+  "npm全局包",
+  "npm list -g --depth=0 --offline --ignore-scripts"
+ ],
+ "npmlocal": [
+  "项目npm依赖",
+  "npm list --depth=0 --offline --ignore-scripts"
+ ],
+ "brewprefix": [
+  "brew安装前缀",
+  "brew --prefix"
+ ],
+ "staged": [
+  "已暂存的变更摘要",
+  "git --no-pager diff --cached --stat"
+ ],
+ "tracked": [
+  "git跟踪的文件",
+  "git ls-files"
+ ],
+ "untracked": [
+  "未跟踪文件清单",
+  "git ls-files --others --exclude-standard"
+ ],
+ "ignored": [
+  "git忽略的文件",
+  "git ls-files --others --ignored --exclude-standard"
+ ],
+ "headid": [
+  "最新提交哈希",
+  "git rev-parse HEAD"
+ ],
+ "worktrees": [
+  "git工作树列表",
+  "git worktree list"
+ ],
+ "dirs": [
+  "所有子目录",
+  "find . -mindepth 1 -type d"
+ ],
+ "links": [
+  "符号链接列表",
+  "find . -type l"
+ ],
+ "empty": [
+  "零字节文件",
+  "find . -type f -size 0c"
+ ],
+ "breakdown": [
+  "各目录占用空间",
+  "du -hd 1 ."
+ ],
+ "robot": [
+  "机器人描述文件",
+  "find . -type f \\( -iname '*.urdf' -o -iname '*.xacro' -o -iname '*.sdf' -o -iname '*.mjcf' \\)"
+ ],
+ "weights": [
+  "训练权重文件",
+  "find . -type f \\( -iname '*.safetensors' -o -iname '*.gguf' -o -iname '*.pt' -o -iname '*.pth' -o -iname '*.onnx' -o -iname '*.ckpt' -o -iname '*.tflite' -o -iname '*.mlmodel' \\)"
+ ],
+ "cad": [
+  "CAD图纸",
+  "find . -type f \\( -iname '*.step' -o -iname '*.stp' -o -iname '*.iges' -o -iname '*.igs' -o -iname '*.dxf' -o -iname '*.dwg' -o -iname '*.sldprt' -o -iname '*.sldasm' \\)"
+ ],
+ "source": [
+  "源码文件",
+  "find . -type f \\( -iname '*.py' -o -iname '*.swift' -o -iname '*.c' -o -iname '*.cc' -o -iname '*.cpp' -o -iname '*.cxx' -o -iname '*.h' -o -iname '*.hpp' -o -iname '*.m' -o -iname '*.mm' -o -iname '*.rs' -o -iname '*.go' -o -iname '*.java' -o -iname '*.js' -o -iname '*.ts' -o -iname '*.rb' -o -iname '*.lua' \\)"
+ ],
+ "disk": [
+  "磁盘空间",
+  "df -h"
+ ],
+ "memory": [
+  "内存用量",
+  "top -l 1 -n 0 | grep \"^PhysMem\""
+ ],
+ "cpu": [
+  "处理器负载",
+  "top -l 1 -n 0 | grep \"^CPU usage\""
+ ],
+ "uptime": [
+  "连续运行时间",
+  "uptime"
+ ],
+ "os": [
+  "系统版本",
+  "sw_vers"
+ ],
+ "arch": [
+  "处理器架构",
+  "uname -m"
+ ],
+ "cwd": [
+  "当前路径",
+  "pwd"
+ ],
+ "list": [
+  "目录内容",
+  "ls -lah"
+ ],
+ "size": [
+  "目录大小",
+  "du -sh ."
+ ],
+ "ports": [
+  "监听端口",
+  "lsof -nP -iTCP -sTCP:LISTEN"
+ ],
+ "branch": [
+  "当前分支",
+  "git branch --show-current"
+ ],
+ "status": [
+  "工作区状态",
+  "git status --short --branch"
+ ],
+ "log": [
+  "近期提交历史",
+  "git --no-pager log -10 --oneline"
+ ],
+ "env": [
+  "Conda环境",
+  "conda env list"
+ ],
+ "piplist": [
+  "pip依赖列表",
+  "python -m pip list --disable-pip-version-check"
+ ],
+ "brewlist": [
+  "Homebrew已装软件",
+  "brew list"
+ ],
+ "ip": [
+  "内网地址",
+  "ifconfig | awk '$1 == \"inet\" && $2 != \"127.0.0.1\" {print $2}'"
+ ],
+ "gitroot": [
+  "仓库根目录",
+  "git rev-parse --show-toplevel"
+ ],
+ "condapkgs": [
+  "Conda依赖",
+  "conda list"
+ ],
+ "battery": [
+  "电量及供电状态",
+  "pmset -g batt"
+ ],
+ "memtotal": [
+  "物理内存总量",
+  "sysctl -n hw.memsize | awk '{print $1 / 1073741824, \"GiB\"}'"
+ ],
+ "chip": [
+  "处理器型号",
+  "sysctl -n machdep.cpu.brand_string"
+ ],
+ "cores": [
+  "物理核心数",
+  "sysctl -n hw.physicalcpu"
+ ],
+ "hostname": [
+  "主机名",
+  "hostname"
+ ],
+ "branches": [
+  "本地分支清单",
+  "git --no-pager branch --list"
+ ],
+ "tags": [
+  "版本标签",
+  "git --no-pager tag --list"
+ ],
+ "stash": [
+  "储藏记录",
+  "git --no-pager stash list"
+ ],
+ "diff": [
+  "未暂存变更",
+  "git --no-pager diff --stat"
+ ],
+ "user": [
+  "当前用户名",
+  "whoami"
+ ],
+ "groups": [
+  "当前用户所属组",
+  "id -Gn"
+ ],
+ "users": [
+  "已经登录的用户列表",
+  "who"
+ ],
+ "today": [
+  "系统日期时间",
+  "date"
+ ],
+ "calendar": [
+  "本月日历",
+  "cal"
+ ],
+ "zone": [
+  "当前时区",
+  "date '+%Z %z'"
+ ],
+ "epoch": [
+  "Unix时间戳",
+  "date +%s"
+ ],
+ "kernel": [
+  "内核版本",
+  "uname -r"
+ ],
+ "machine": [
+  "操作系统与硬件架构概况",
+  "uname -a"
+ ],
+ "model": [
+  "Mac机型标识符",
+  "sysctl -n hw.model"
+ ],
+ "boot": [
+  "上次开机时间",
+  "sysctl -n kern.boottime"
+ ],
+ "load": [
+  "系统平均负载",
+  "sysctl -n vm.loadavg"
+ ],
+ "vm": [
+  "虚拟内存统计",
+  "vm_stat"
+ ],
+ "volumes": [
+  "已挂载卷清单",
+  "ls -1 /Volumes"
+ ],
+ "mounts": [
+  "文件系统挂载信息",
+  "mount"
+ ],
+ "fs": [
+  "当前目录所在磁盘的剩余空间",
+  "df -h ."
+ ],
+ "inodes": [
+  "磁盘inode占用",
+  "df -i"
+ ],
+ "audiolevel": [
+  "系统输出音量",
+  "osascript -e 'output volume of (get volume settings)'"
+ ],
+ "mute": [
+  "扬声器静音状态",
+  "osascript -e 'output muted of (get volume settings)'"
+ ],
+ "printer": [
+  "打印机状态",
+  "lpstat -p -d"
+ ],
+ "printjobs": [
+  "打印队列",
+  "lpstat -o"
+ ],
+ "apps": [
+  "应用程序目录清单",
+  "ls -1 /Applications"
+ ],
+ "updates": [
+  "系统安装更新历史",
+  "softwareupdate --history"
+ ],
+ "terminal": [
+  "终端设备名",
+  "tty"
+ ],
+ "termsize": [
+  "终端行列数",
+  "stty size"
+ ],
+ "termconfig": [
+  "当前终端设置",
+  "stty -a"
+ ],
+ "shells": [
+  "系统支持的登录shell列表",
+  "cat /etc/shells"
+ ],
+ "arp": [
+  "ARP缓存表",
+  "arp -an"
+ ],
+ "interfaces": [
+  "网络接口名称",
+  "ifconfig -l"
+ ],
+ "netservices": [
+  "网络服务列表",
+  "networksetup -listallnetworkservices"
+ ],
+ "connections": [
+  "已建立的TCP连接",
+  "lsof -nP -iTCP -sTCP:ESTABLISHED"
+ ],
+ "udp": [
+  "UDP端口占用",
+  "lsof -nP -iUDP"
+ ],
+ "allfiles": [
+  "当前目录包含隐藏项的详细清单",
+  "ls -lah"
+ ],
+ "bytime": [
+  "当前目录按修改时间从新到旧列出",
+  "ls -lt"
+ ],
+ "bysize": [
+  "当前目录按大小从大到小列出",
+  "ls -lhS"
+ ],
+ "allcount": [
+  "当前目录递归统计所有文件总数",
+  "find . -type f -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "dircount": [
+  "递归统计子目录数量",
+  "find . -mindepth 1 -type d -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "emptydirs": [
+  "查找空文件夹",
+  "find . -type d -empty"
+ ],
+ "currentdirs": [
+  "只列当前层的子文件夹",
+  "find . -mindepth 1 -maxdepth 1 -type d"
+ ],
+ "recentday": [
+  "过去24小时内修改的文件",
+  "find . -type f -mtime -1"
+ ],
+ "archives": [
+  "查找压缩包",
+  "find . -type f \\( -iname '*.zip' -o -iname '*.tar' -o -iname '*.gz' -o -iname '*.7z' -o -iname '*.rar' -o -iname '*.bz2' -o -iname '*.xz' \\)"
+ ],
+ "gitcount": [
+  "当前分支提交总数",
+  "git rev-list --count HEAD"
+ ],
+ "gitwho": [
+  "Git提交者姓名配置",
+  "git config --get user.name"
+ ],
+ "gitemail": [
+  "Git提交者邮箱配置",
+  "git config --get user.email"
+ ],
+ "gitremote": [
+  "Git远程仓库名称",
+  "git remote"
+ ],
+ "gitrbranch": [
+  "Git远程分支列表",
+  "git --no-pager branch -r"
+ ],
+ "gitallbranch": [
+  "Git本地和远程所有分支",
+  "git --no-pager branch -a"
+ ],
+ "gitlast": [
+  "最近一次Git提交摘要",
+  "git --no-pager log -1 --oneline"
+ ],
+ "gitlastfiles": [
+  "上次提交改动文件清单",
+  "git --no-pager show --name-only --format= HEAD"
+ ],
+ "gitpeople": [
+  "Git贡献者提交次数排行",
+  "git --no-pager shortlog -sn HEAD"
+ ],
+ "gitgraph": [
+  "Git提交关系图",
+  "git --no-pager log --graph --oneline --decorate -30"
+ ],
+ "gitconflict": [
+  "Git冲突文件",
+  "git --no-pager diff --name-only --diff-filter=U"
+ ],
+ "gitmodified": [
+  "Git已修改未暂存的文件名列表",
+  "git --no-pager diff --name-only"
+ ],
+ "gitindex": [
+  "Git暂存区文件名列表",
+  "git --no-pager diff --cached --name-only"
+ ],
+ "gitup": [
+  "当前分支跟踪的上游分支",
+  "git rev-parse --abbrev-ref --symbolic-full-name '@{upstream}'"
+ ],
+ "gitpending": [
+  "Git未推送的提交",
+  "git --no-pager log --oneline '@{upstream}..HEAD'"
+ ],
+ "gitsub": [
+  "Git子模块状态",
+  "git submodule status"
+ ],
+ "dockerrun": [
+  "Docker正在运行的容器",
+  "docker ps"
+ ],
+ "dockerall": [
+  "Docker全部容器含停止的",
+  "docker ps -a"
+ ],
+ "dockerimages": [
+  "Docker本地镜像列表",
+  "docker image ls"
+ ],
+ "dockervol": [
+  "Docker数据卷列表",
+  "docker volume ls"
+ ],
+ "dockernet": [
+  "Docker网络列表",
+  "docker network ls"
+ ],
+ "dockerspace": [
+  "Docker磁盘占用",
+  "docker system df"
+ ],
+ "dockerstats": [
+  "Docker容器资源快照",
+  "docker stats --no-stream"
+ ],
+ "compose": [
+  "Docker Compose服务状态",
+  "docker compose ps"
+ ],
+ "brewcask": [
+  "Homebrew安装的图形应用",
+  "brew list --cask"
+ ],
+ "brewformula": [
+  "Homebrew命令行软件清单",
+  "brew list --formula"
+ ],
+ "brewcache": [
+  "Homebrew缓存目录",
+  "brew --cache"
+ ],
+ "brewversions": [
+  "Homebrew安装包版本列表",
+  "brew list --versions"
+ ],
+ "pipfreeze": [
+  "Python环境依赖及固定版本",
+  "python3 -m pip freeze --disable-pip-version-check"
+ ],
+ "pipcache": [
+  "pip缓存位置",
+  "python3 -m pip cache dir"
+ ],
+ "pyversions": [
+  "pyenv管理的Python版本",
+  "pyenv versions"
+ ],
+ "npmprefix": [
+  "npm全局安装前缀",
+  "npm prefix -g"
+ ],
+ "npmcache": [
+  "npm缓存目录",
+  "npm config get cache"
+ ],
+ "nodebin": [
+  "Node可执行文件位置",
+  "whence -p -- node"
+ ],
+ "xcode": [
+  "Xcode版本",
+  "xcodebuild -version"
+ ],
+ "sdks": [
+  "Xcode SDK列表",
+  "xcodebuild -showsdks"
+ ],
+ "javaenv": [
+  "本机安装的Java版本清单",
+  "/usr/libexec/java_home -V"
+ ],
+ "sim": [
+  "iOS模拟器设备列表",
+  "xcrun simctl list devices available"
+ ],
+ "swift": [
+  "Swift编译器版本",
+  "swift --version"
+ ],
+ "sysx0": [
+  "硬件概览",
+  "system_profiler SPHardwareDataType"
+ ],
+ "sysx1": [
+  "内存硬件信息",
+  "system_profiler SPMemoryDataType"
+ ],
+ "sysx2": [
+  "储存设备详情",
+  "system_profiler SPStorageDataType"
+ ],
+ "sysx3": [
+  "NVMe设备",
+  "system_profiler SPNVMeDataType"
+ ],
+ "sysx4": [
+  "读卡器详情",
+  "system_profiler SPCardReaderDataType"
+ ],
+ "sysx5": [
+  "雷雳设备",
+  "system_profiler SPThunderboltDataType"
+ ],
+ "sysx6": [
+  "以太网卡详情",
+  "system_profiler SPEthernetDataType"
+ ],
+ "sysx7": [
+  "无线局域网硬件信息",
+  "system_profiler SPAirPortDataType"
+ ],
+ "sysx8": [
+  "系统字体列表",
+  "system_profiler SPFontsDataType"
+ ],
+ "sysx9": [
+  "系统扩展列表",
+  "system_profiler SPExtensionsDataType"
+ ],
+ "sysx10": [
+  "系统框架清单",
+  "system_profiler SPFrameworksDataType"
+ ],
+ "sysx11": [
+  "打印机详情",
+  "system_profiler SPPrintersDataType"
+ ],
+ "sysx12": [
+  "已安装应用详情",
+  "system_profiler SPApplicationsDataType"
+ ],
+ "sysx13": [
+  "开发工具概览",
+  "system_profiler SPDeveloperToolsDataType"
+ ],
+ "sysx14": [
+  "系统语言地区详情",
+  "system_profiler SPInternationalDataType"
+ ],
+ "sysx15": [
+  "网络卷详情",
+  "system_profiler SPNetworkVolumeDataType"
+ ],
+ "sysx16": [
+  "启动磁盘详情",
+  "diskutil info /"
+ ],
+ "sysx17": [
+  "APFS容器列表",
+  "diskutil apfs list"
+ ],
+ "sysx18": [
+  "外接磁盘",
+  "diskutil list external"
+ ],
+ "sysx19": [
+  "磁盘映像挂载状态",
+  "hdiutil info"
+ ],
+ "sysx20": [
+  "定时唤醒计划",
+  "pmset -g sched"
+ ],
+ "sysx21": [
+  "电源管理能力",
+  "pmset -g cap"
+ ],
+ "sysx22": [
+  "系统散热状态",
+  "pmset -g therm"
+ ],
+ "sysx23": [
+  "系统构建号",
+  "sw_vers -buildVersion"
+ ],
+ "sysx24": [
+  "系统产品名",
+  "sw_vers -productName"
+ ],
+ "sysx25": [
+  "系统版本号数字",
+  "sw_vers -productVersion"
+ ],
+ "sysx26": [
+  "系统页大小",
+  "sysctl -n hw.pagesize"
+ ],
+ "sysx27": [
+  "缓存行大小",
+  "sysctl -n hw.cachelinesize"
+ ],
+ "sysx28": [
+  "系统最大进程数",
+  "sysctl -n kern.maxproc"
+ ],
+ "sysx29": [
+  "系统最大文件数",
+  "sysctl -n kern.maxfiles"
+ ],
+ "sysx30": [
+  "当前用户编号",
+  "id -u"
+ ],
+ "sysx31": [
+  "当前用户主组编号",
+  "id -g"
+ ],
+ "sysx32": [
+  "当前用户主组名称",
+  "id -gn"
+ ],
+ "sysx33": [
+  "当前用户身份详情",
+  "id"
+ ],
+ "sysx34": [
+  "终端别名列表",
+  "alias"
+ ],
+ "sysx35": [
+  "当前资源限制",
+  "ulimit -a"
+ ],
+ "sysx36": [
+  "当前文件描述符限制",
+  "ulimit -n"
+ ],
+ "sysx37": [
+  "默认文件权限掩码",
+  "umask"
+ ],
+ "sysx38": [
+  "终端可用编码",
+  "iconv -l"
+ ],
+ "sysx39": [
+  "可用区域列表",
+  "locale -a"
+ ],
+ "sysx40": [
+  "UTC时间",
+  "date -u"
+ ],
+ "sysx41": [
+  "今年日历",
+  "cal -y"
+ ],
+ "sysx42": [
+  "当前周数",
+  "date +%V"
+ ],
+ "sysx43": [
+  "本机共享名称",
+  "scutil --get ComputerName"
+ ],
+ "sysx44": [
+  "本地网络主机名",
+  "scutil --get LocalHostName"
+ ],
+ "sysx45": [
+  "网络连通性概要",
+  "scutil --nwi"
+ ],
+ "sysx46": [
+  "网络位置列表",
+  "networksetup -listlocations"
+ ],
+ "sysx47": [
+  "当前网络位置",
+  "networksetup -getcurrentlocation"
+ ],
+ "sysx48": [
+  "网络服务顺序",
+  "networksetup -listnetworkserviceorder"
+ ],
+ "sysx49": [
+  "系统安装包标识列表",
+  "pkgutil --pkgs"
+ ],
+ "sysx50": [
+  "系统服务列表",
+  "launchctl list"
+ ],
+ "sysx51": [
+  "Homebrew仓库路径",
+  "brew --repository"
+ ],
+ "sysx52": [
+  "Homebrew软件存放目录",
+  "brew --cellar"
+ ],
+ "sysx53": [
+  "Homebrew第三方源",
+  "brew tap"
+ ],
+ "sysx54": [
+  "Homebrew环境配置",
+  "brew config"
+ ],
+ "sysx55": [
+  "Homebrew软件依赖树",
+  "brew deps --installed --tree"
+ ],
+ "sysx56": [
+  "Homebrew叶子包",
+  "brew leaves"
+ ],
+ "sysx57": [
+  "Python缓存统计",
+  "python3 -m pip cache info"
+ ],
+ "sysx58": [
+  "Python缓存包列表",
+  "python3 -m pip cache list"
+ ],
+ "sysx59": [
+  "Python标准库路径",
+  "python3 -I -S -c 'import sysconfig; print(sysconfig.get_path(\"stdlib\"))'"
+ ],
+ "sysx60": [
+  "Node运行时各组件版本",
+  "node -p 'process.versions'"
+ ],
+ "sysx61": [
+  "npm全局包目录",
+  "npm root -g"
+ ],
+ "sysx62": [
+  "npm项目包目录",
+  "npm root"
+ ],
+ "sysx63": [
+  "Git仓库元数据目录",
+  "git rev-parse --git-dir"
+ ],
+ "sysx64": [
+  "Git对象库占用",
+  "git count-objects -vH"
+ ],
+ "sysx65": [
+  "Git合并提交历史",
+  "git --no-pager log --merges --oneline"
+ ],
+ "sysx66": [
+  "Git非合并提交历史",
+  "git --no-pager log --no-merges --oneline"
+ ],
+ "sysx67": [
+  "Git当前提交短哈希",
+  "git rev-parse --short HEAD"
+ ],
+ "sysx68": [
+  "Git已合并分支",
+  "git --no-pager branch --merged"
+ ],
+ "sysx69": [
+  "Git未合并分支",
+  "git --no-pager branch --no-merged"
+ ],
+ "sysx70": [
+  "Git工作区空白错误",
+  "git --no-pager diff --check"
+ ],
+ "sysx71": [
+  "Git暂存区空白错误",
+  "git --no-pager diff --cached --check"
+ ],
+ "sysx72": [
+  "Git当前标签描述",
+  "git describe --tags --always"
+ ],
+ "sysx73": [
+  "Git当前是否浅克隆",
+  "git rev-parse --is-shallow-repository"
+ ],
+ "sysx74": [
+  "Git忽略规则文件路径",
+  "git config --get core.excludesfile"
+ ],
+ "sysx75": [
+  "Git工作区改动行数",
+  "git --no-pager diff --numstat"
+ ],
+ "sysx76": [
+  "Git暂存区改动行数",
+  "git --no-pager diff --cached --numstat"
+ ],
+ "sysx77": [
+  "当前SDK版本",
+  "xcrun --show-sdk-version"
+ ],
+ "sysx78": [
+  "Swift编译器路径",
+  "xcrun --find swiftc"
+ ],
+ "sysx79": [
+  "Clang编译器路径",
+  "xcrun --find clang"
+ ],
+ "sysx80": [
+  "模拟器运行时清单",
+  "xcrun simctl list runtimes"
+ ],
+ "sysx81": [
+  "模拟器设备类型",
+  "xcrun simctl list devicetypes"
+ ],
+ "filesx0": [
+  "查找三维模型",
+  "find . -type f \\( -iname '*.step' -o -iname '*.stp' -o -iname '*.iges' -o -iname '*.igs' -o -iname '*.stl' -o -iname '*.obj' -o -iname '*.3mf' -o -iname '*.glb' -o -iname '*.gltf' -o -iname '*.fbx' -o -iname '*.dae' -o -iname '*.ply' -o -iname '*.usd' -o -iname '*.usdz' -o -iname '*.blend' \\)"
+ ],
+ "countx0": [
+  "统计三维模型数量",
+  "find . -type f \\( -iname '*.step' -o -iname '*.stp' -o -iname '*.iges' -o -iname '*.igs' -o -iname '*.stl' -o -iname '*.obj' -o -iname '*.3mf' -o -iname '*.glb' -o -iname '*.gltf' -o -iname '*.fbx' -o -iname '*.dae' -o -iname '*.ply' -o -iname '*.usd' -o -iname '*.usdz' -o -iname '*.blend' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx1": [
+  "查找机器人模型",
+  "find . -type f \\( -iname '*.urdf' -o -iname '*.xacro' -o -iname '*.sdf' -o -iname '*.mjcf' -o -iname '*.step' -o -iname '*.stp' -o -iname '*.stl' -o -iname '*.dae' \\)"
+ ],
+ "countx1": [
+  "统计机器人模型数量",
+  "find . -type f \\( -iname '*.urdf' -o -iname '*.xacro' -o -iname '*.sdf' -o -iname '*.mjcf' -o -iname '*.step' -o -iname '*.stp' -o -iname '*.stl' -o -iname '*.dae' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx2": [
+  "查找三维网格",
+  "find . -type f \\( -iname '*.stl' -o -iname '*.obj' -o -iname '*.ply' -o -iname '*.off' -o -iname '*.3mf' \\)"
+ ],
+ "countx2": [
+  "统计三维网格数量",
+  "find . -type f \\( -iname '*.stl' -o -iname '*.obj' -o -iname '*.ply' -o -iname '*.off' -o -iname '*.3mf' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx3": [
+  "查找点云",
+  "find . -type f \\( -iname '*.pcd' -o -iname '*.ply' -o -iname '*.las' -o -iname '*.laz' -o -iname '*.xyz' -o -iname '*.e57' \\)"
+ ],
+ "countx3": [
+  "统计点云数量",
+  "find . -type f \\( -iname '*.pcd' -o -iname '*.ply' -o -iname '*.las' -o -iname '*.laz' -o -iname '*.xyz' -o -iname '*.e57' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx4": [
+  "查找仿真场景",
+  "find . -type f \\( -iname '*.world' -o -iname '*.sdf' -o -iname '*.mjcf' -o -iname '*.usd' -o -iname '*.usda' -o -iname '*.usdc' -o -iname '*.usdz' \\)"
+ ],
+ "countx4": [
+  "统计仿真场景数量",
+  "find . -type f \\( -iname '*.world' -o -iname '*.sdf' -o -iname '*.mjcf' -o -iname '*.usd' -o -iname '*.usda' -o -iname '*.usdc' -o -iname '*.usdz' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx5": [
+  "查找ROS录包",
+  "find . -type f \\( -iname '*.bag' -o -iname '*.db3' -o -iname '*.mcap' \\)"
+ ],
+ "countx5": [
+  "统计ROS录包数量",
+  "find . -type f \\( -iname '*.bag' -o -iname '*.db3' -o -iname '*.mcap' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx6": [
+  "查找机械设计图",
+  "find . -type f \\( -iname '*.dwg' -o -iname '*.dxf' -o -iname '*.slddrw' -o -iname '*.idw' \\)"
+ ],
+ "countx6": [
+  "统计机械设计图数量",
+  "find . -type f \\( -iname '*.dwg' -o -iname '*.dxf' -o -iname '*.slddrw' -o -iname '*.idw' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx7": [
+  "查找电路板设计",
+  "find . -type f \\( -iname '*.kicad_pcb' -o -iname '*.brd' -o -iname '*.pcbdoc' -o -iname '*.gbr' -o -iname '*.drl' \\)"
+ ],
+ "countx7": [
+  "统计电路板设计数量",
+  "find . -type f \\( -iname '*.kicad_pcb' -o -iname '*.brd' -o -iname '*.pcbdoc' -o -iname '*.gbr' -o -iname '*.drl' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx8": [
+  "查找电路原理图",
+  "find . -type f \\( -iname '*.kicad_sch' -o -iname '*.sch' -o -iname '*.schdoc' \\)"
+ ],
+ "countx8": [
+  "统计电路原理图数量",
+  "find . -type f \\( -iname '*.kicad_sch' -o -iname '*.sch' -o -iname '*.schdoc' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx9": [
+  "查找图片",
+  "find . -type f \\( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.gif' -o -iname '*.webp' -o -iname '*.bmp' -o -iname '*.tif' -o -iname '*.tiff' -o -iname '*.heic' -o -iname '*.heif' -o -iname '*.avif' -o -iname '*.svg' \\)"
+ ],
+ "countx9": [
+  "统计图片数量",
+  "find . -type f \\( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.gif' -o -iname '*.webp' -o -iname '*.bmp' -o -iname '*.tif' -o -iname '*.tiff' -o -iname '*.heic' -o -iname '*.heif' -o -iname '*.avif' -o -iname '*.svg' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx10": [
+  "查找相机原片",
+  "find . -type f \\( -iname '*.cr2' -o -iname '*.cr3' -o -iname '*.nef' -o -iname '*.arw' -o -iname '*.raf' -o -iname '*.rw2' -o -iname '*.orf' -o -iname '*.dng' \\)"
+ ],
+ "countx10": [
+  "统计相机原片数量",
+  "find . -type f \\( -iname '*.cr2' -o -iname '*.cr3' -o -iname '*.nef' -o -iname '*.arw' -o -iname '*.raf' -o -iname '*.rw2' -o -iname '*.orf' -o -iname '*.dng' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx11": [
+  "查找矢量图",
+  "find . -type f \\( -iname '*.svg' -o -iname '*.eps' -o -iname '*.ai' \\)"
+ ],
+ "countx11": [
+  "统计矢量图数量",
+  "find . -type f \\( -iname '*.svg' -o -iname '*.eps' -o -iname '*.ai' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx12": [
+  "查找设计稿",
+  "find . -type f \\( -iname '*.psd' -o -iname '*.ai' -o -iname '*.sketch' -o -iname '*.fig' -o -iname '*.xd' -o -iname '*.afdesign' \\)"
+ ],
+ "countx12": [
+  "统计设计稿数量",
+  "find . -type f \\( -iname '*.psd' -o -iname '*.ai' -o -iname '*.sketch' -o -iname '*.fig' -o -iname '*.xd' -o -iname '*.afdesign' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx13": [
+  "查找音频",
+  "find . -type f \\( -iname '*.wav' -o -iname '*.mp3' -o -iname '*.flac' -o -iname '*.m4a' -o -iname '*.aac' -o -iname '*.ogg' -o -iname '*.opus' -o -iname '*.aiff' -o -iname '*.wma' \\)"
+ ],
+ "countx13": [
+  "统计音频数量",
+  "find . -type f \\( -iname '*.wav' -o -iname '*.mp3' -o -iname '*.flac' -o -iname '*.m4a' -o -iname '*.aac' -o -iname '*.ogg' -o -iname '*.opus' -o -iname '*.aiff' -o -iname '*.wma' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx14": [
+  "查找视频",
+  "find . -type f \\( -iname '*.mp4' -o -iname '*.mov' -o -iname '*.mkv' -o -iname '*.avi' -o -iname '*.m4v' -o -iname '*.webm' -o -iname '*.flv' -o -iname '*.wmv' -o -iname '*.mpg' -o -iname '*.mpeg' \\)"
+ ],
+ "countx14": [
+  "统计视频数量",
+  "find . -type f \\( -iname '*.mp4' -o -iname '*.mov' -o -iname '*.mkv' -o -iname '*.avi' -o -iname '*.m4v' -o -iname '*.webm' -o -iname '*.flv' -o -iname '*.wmv' -o -iname '*.mpg' -o -iname '*.mpeg' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx15": [
+  "查找字幕",
+  "find . -type f \\( -iname '*.srt' -o -iname '*.ass' -o -iname '*.ssa' -o -iname '*.vtt' -o -iname '*.sub' \\)"
+ ],
+ "countx15": [
+  "统计字幕数量",
+  "find . -type f \\( -iname '*.srt' -o -iname '*.ass' -o -iname '*.ssa' -o -iname '*.vtt' -o -iname '*.sub' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx16": [
+  "查找字体",
+  "find . -type f \\( -iname '*.ttf' -o -iname '*.otf' -o -iname '*.ttc' -o -iname '*.woff' -o -iname '*.woff2' \\)"
+ ],
+ "countx16": [
+  "统计字体数量",
+  "find . -type f \\( -iname '*.ttf' -o -iname '*.otf' -o -iname '*.ttc' -o -iname '*.woff' -o -iname '*.woff2' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx17": [
+  "查找电子书",
+  "find . -type f \\( -iname '*.epub' -o -iname '*.mobi' -o -iname '*.azw' -o -iname '*.azw3' -o -iname '*.fb2' \\)"
+ ],
+ "countx17": [
+  "统计电子书数量",
+  "find . -type f \\( -iname '*.epub' -o -iname '*.mobi' -o -iname '*.azw' -o -iname '*.azw3' -o -iname '*.fb2' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx18": [
+  "查找办公文档",
+  "find . -type f \\( -iname '*.doc' -o -iname '*.docx' -o -iname '*.docm' -o -iname '*.xls' -o -iname '*.xlsx' -o -iname '*.xlsm' -o -iname '*.ppt' -o -iname '*.pptx' -o -iname '*.pptm' -o -iname '*.odt' -o -iname '*.ods' -o -iname '*.odp' \\)"
+ ],
+ "countx18": [
+  "统计办公文档数量",
+  "find . -type f \\( -iname '*.doc' -o -iname '*.docx' -o -iname '*.docm' -o -iname '*.xls' -o -iname '*.xlsx' -o -iname '*.xlsm' -o -iname '*.ppt' -o -iname '*.pptx' -o -iname '*.pptm' -o -iname '*.odt' -o -iname '*.ods' -o -iname '*.odp' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx19": [
+  "查找文字文档",
+  "find . -type f \\( -iname '*.doc' -o -iname '*.docx' -o -iname '*.docm' -o -iname '*.odt' -o -iname '*.rtf' \\)"
+ ],
+ "countx19": [
+  "统计文字文档数量",
+  "find . -type f \\( -iname '*.doc' -o -iname '*.docx' -o -iname '*.docm' -o -iname '*.odt' -o -iname '*.rtf' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx20": [
+  "查找演示文稿",
+  "find . -type f \\( -iname '*.ppt' -o -iname '*.pptx' -o -iname '*.pptm' -o -iname '*.odp' -o -iname '*.key' \\)"
+ ],
+ "countx20": [
+  "统计演示文稿数量",
+  "find . -type f \\( -iname '*.ppt' -o -iname '*.pptx' -o -iname '*.pptm' -o -iname '*.odp' -o -iname '*.key' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx21": [
+  "查找电子表格",
+  "find . -type f \\( -iname '*.xlsx' -o -iname '*.xls' -o -iname '*.xlsm' -o -iname '*.ods' -o -iname '*.numbers' -o -iname '*.csv' -o -iname '*.tsv' \\)"
+ ],
+ "countx21": [
+  "统计电子表格数量",
+  "find . -type f \\( -iname '*.xlsx' -o -iname '*.xls' -o -iname '*.xlsm' -o -iname '*.ods' -o -iname '*.numbers' -o -iname '*.csv' -o -iname '*.tsv' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx22": [
+  "查找纯文本",
+  "find . -type f \\( -iname '*.txt' -o -iname '*.text' \\)"
+ ],
+ "countx22": [
+  "统计纯文本数量",
+  "find . -type f \\( -iname '*.txt' -o -iname '*.text' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx23": [
+  "查找笔记文档",
+  "find . -type f \\( -iname '*.md' -o -iname '*.markdown' -o -iname '*.mdx' \\)"
+ ],
+ "countx23": [
+  "统计笔记文档数量",
+  "find . -type f \\( -iname '*.md' -o -iname '*.markdown' -o -iname '*.mdx' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx24": [
+  "查找日志文件",
+  "find . -type f \\( -iname '*.log' -o -iname '*.logs' \\)"
+ ],
+ "countx24": [
+  "统计日志文件数量",
+  "find . -type f \\( -iname '*.log' -o -iname '*.logs' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx25": [
+  "查找数据库文件",
+  "find . -type f \\( -iname '*.sqlite' -o -iname '*.sqlite3' -o -iname '*.db' -o -iname '*.duckdb' \\)"
+ ],
+ "countx25": [
+  "统计数据库文件数量",
+  "find . -type f \\( -iname '*.sqlite' -o -iname '*.sqlite3' -o -iname '*.db' -o -iname '*.duckdb' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx26": [
+  "查找科学数据文件",
+  "find . -type f \\( -iname '*.mat' -o -iname '*.npy' -o -iname '*.npz' -o -iname '*.h5' -o -iname '*.hdf5' -o -iname '*.nc' \\)"
+ ],
+ "countx26": [
+  "统计科学数据文件数量",
+  "find . -type f \\( -iname '*.mat' -o -iname '*.npy' -o -iname '*.npz' -o -iname '*.h5' -o -iname '*.hdf5' -o -iname '*.nc' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx27": [
+  "查找列式数据文件",
+  "find . -type f \\( -iname '*.parquet' -o -iname '*.orc' -o -iname '*.feather' -o -iname '*.arrow' \\)"
+ ],
+ "countx27": [
+  "统计列式数据文件数量",
+  "find . -type f \\( -iname '*.parquet' -o -iname '*.orc' -o -iname '*.feather' -o -iname '*.arrow' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx28": [
+  "查找配置文件",
+  "find . -type f \\( -iname '*.ini' -o -iname '*.cfg' -o -iname '*.conf' -o -iname '*.toml' -o -iname '*.yaml' -o -iname '*.yml' -o -iname '*.properties' \\)"
+ ],
+ "countx28": [
+  "统计配置文件数量",
+  "find . -type f \\( -iname '*.ini' -o -iname '*.cfg' -o -iname '*.conf' -o -iname '*.toml' -o -iname '*.yaml' -o -iname '*.yml' -o -iname '*.properties' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx29": [
+  "查找前端源码",
+  "find . -type f \\( -iname '*.html' -o -iname '*.htm' -o -iname '*.css' -o -iname '*.scss' -o -iname '*.sass' -o -iname '*.less' -o -iname '*.vue' -o -iname '*.svelte' -o -iname '*.jsx' -o -iname '*.tsx' -o -iname '*.js' -o -iname '*.ts' \\)"
+ ],
+ "countx29": [
+  "统计前端源码数量",
+  "find . -type f \\( -iname '*.html' -o -iname '*.htm' -o -iname '*.css' -o -iname '*.scss' -o -iname '*.sass' -o -iname '*.less' -o -iname '*.vue' -o -iname '*.svelte' -o -iname '*.jsx' -o -iname '*.tsx' -o -iname '*.js' -o -iname '*.ts' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx30": [
+  "查找Python源码",
+  "find . -type f \\( -iname '*.py' -o -iname '*.pyw' -o -iname '*.pyi' \\)"
+ ],
+ "countx30": [
+  "统计Python源码数量",
+  "find . -type f \\( -iname '*.py' -o -iname '*.pyw' -o -iname '*.pyi' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx31": [
+  "查找C和C++源码",
+  "find . -type f \\( -iname '*.c' -o -iname '*.cc' -o -iname '*.cpp' -o -iname '*.cxx' -o -iname '*.h' -o -iname '*.hh' -o -iname '*.hpp' -o -iname '*.hxx' \\)"
+ ],
+ "countx31": [
+  "统计C和C++源码数量",
+  "find . -type f \\( -iname '*.c' -o -iname '*.cc' -o -iname '*.cpp' -o -iname '*.cxx' -o -iname '*.h' -o -iname '*.hh' -o -iname '*.hpp' -o -iname '*.hxx' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx32": [
+  "查找编译产物",
+  "find . -type f \\( -iname '*.o' -o -iname '*.obj' -o -iname '*.a' -o -iname '*.lib' -o -iname '*.dylib' -o -iname '*.so' -o -iname '*.dll' -o -iname '*.class' -o -iname '*.pyc' \\)"
+ ],
+ "countx32": [
+  "统计编译产物数量",
+  "find . -type f \\( -iname '*.o' -o -iname '*.obj' -o -iname '*.a' -o -iname '*.lib' -o -iname '*.dylib' -o -iname '*.so' -o -iname '*.dll' -o -iname '*.class' -o -iname '*.pyc' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx33": [
+  "查找动态库",
+  "find . -type f \\( -iname '*.so' -o -iname '*.dylib' -o -iname '*.dll' \\)"
+ ],
+ "countx33": [
+  "统计动态库数量",
+  "find . -type f \\( -iname '*.so' -o -iname '*.dylib' -o -iname '*.dll' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx34": [
+  "查找软件安装包",
+  "find . -type f \\( -iname '*.dmg' -o -iname '*.pkg' -o -iname '*.mpkg' -o -iname '*.msi' -o -iname '*.deb' -o -iname '*.rpm' -o -iname '*.apk' -o -iname '*.ipa' \\)"
+ ],
+ "countx34": [
+  "统计软件安装包数量",
+  "find . -type f \\( -iname '*.dmg' -o -iname '*.pkg' -o -iname '*.mpkg' -o -iname '*.msi' -o -iname '*.deb' -o -iname '*.rpm' -o -iname '*.apk' -o -iname '*.ipa' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx35": [
+  "查找磁盘镜像",
+  "find . -type f \\( -iname '*.dmg' -o -iname '*.iso' -o -iname '*.img' -o -iname '*.sparseimage' -o -iname '*.sparsebundle' \\)"
+ ],
+ "countx35": [
+  "统计磁盘镜像数量",
+  "find . -type f \\( -iname '*.dmg' -o -iname '*.iso' -o -iname '*.img' -o -iname '*.sparseimage' -o -iname '*.sparsebundle' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx36": [
+  "查找备份文件",
+  "find . -type f \\( -iname '*.bak' -o -iname '*.backup' -o -iname '*.old' -o -iname '*.orig' \\)"
+ ],
+ "countx36": [
+  "统计备份文件数量",
+  "find . -type f \\( -iname '*.bak' -o -iname '*.backup' -o -iname '*.old' -o -iname '*.orig' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx37": [
+  "查找临时文件",
+  "find . -type f \\( -iname '*.tmp' -o -iname '*.temp' -o -iname '*.part' -o -iname '*.swp' \\)"
+ ],
+ "countx37": [
+  "统计临时文件数量",
+  "find . -type f \\( -iname '*.tmp' -o -iname '*.temp' -o -iname '*.part' -o -iname '*.swp' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx38": [
+  "查找压缩归档",
+  "find . -type f \\( -iname '*.zip' -o -iname '*.tar' -o -iname '*.gz' -o -iname '*.bz2' -o -iname '*.xz' -o -iname '*.zst' -o -iname '*.rar' -o -iname '*.7z' -o -iname '*.tgz' -o -iname '*.tbz2' \\)"
+ ],
+ "countx38": [
+  "统计压缩归档数量",
+  "find . -type f \\( -iname '*.zip' -o -iname '*.tar' -o -iname '*.gz' -o -iname '*.bz2' -o -iname '*.xz' -o -iname '*.zst' -o -iname '*.rar' -o -iname '*.7z' -o -iname '*.tgz' -o -iname '*.tbz2' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "filesx39": [
+  "查找数据交换文件",
+  "find . -type f \\( -iname '*.json' -o -iname '*.jsonl' -o -iname '*.ndjson' -o -iname '*.xml' -o -iname '*.csv' -o -iname '*.tsv' \\)"
+ ],
+ "countx39": [
+  "统计数据交换文件数量",
+  "find . -type f \\( -iname '*.json' -o -iname '*.jsonl' -o -iname '*.ndjson' -o -iname '*.xml' -o -iname '*.csv' -o -iname '*.tsv' \\) -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "pressure": [
+  "内存压力",
+  "memory_pressure -Q"
+ ],
+ "procnum": [
+  "进程总数",
+  "ps -A -o pid= | wc -l"
+ ],
+ "guirun": [
+  "正在运行的图形应用",
+  "osascript -e 'tell application \"System Events\" to get name of every application process whose background only is false'"
+ ],
+ "localping": [
+  "本机回环连通性",
+  "ping -c 4 127.0.0.1"
+ ],
+ "hiddenonly": [
+  "本层隐藏项",
+  "find . -mindepth 1 -maxdepth 1 -name '.*'"
+ ],
+ "fsingle": [
+  "当前层普通文件总数",
+  "find . -maxdepth 1 -type f -print0 | tr -cd '\\000' | wc -c"
+ ],
+ "envpath": [
+  "当前虚拟环境路径",
+  "printenv VIRTUAL_ENV"
+ ],
+ "envconda": [
+  "当前Conda环境路径",
+  "printenv CONDA_PREFIX"
+ ],
+ "condaname": [
+  "已激活Conda环境名",
+  "printenv CONDA_DEFAULT_ENV"
+ ],
+ "pythonver": [
+  "Python版本",
+  "python --version"
+ ],
+ "nodever": [
+  "Node版本",
+  "node --version"
+ ],
+ "venvs": [
+  "项目内虚拟环境",
+  "find . -type f -name pyvenv.cfg"
+ ],
+ "zshver": [
+  "Zsh版本",
+  "zsh --version"
+ ],
+ "gitver": [
+  "Git版本",
+  "git --version"
+ ],
+ "lastdate": [
+  "上次提交时间",
+  "git --no-pager log -1 --format=%ci"
+ ],
+ "lastauthor": [
+  "最后一次提交作者",
+  "git --no-pager log -1 --format=%an"
+ ],
+ "lasttitle": [
+  "最后一次提交标题",
+  "git --no-pager log -1 --format=%s"
+ ],
+ "gitaddnum": [
+  "Git暂存文件数量",
+  "git diff --cached --name-only -z | tr -cd '\\000' | wc -c"
+ ],
+ "gittrackednum": [
+  "Git跟踪文件数量",
+  "git ls-files -z | tr -cd '\\000' | wc -c"
+ ],
+ "gitbrnum": [
+  "本地分支数量",
+  "git branch --list | wc -l"
+ ],
+ "gittagnum": [
+  "Git标签总数",
+  "git tag --list | wc -l"
+ ],
+ "gitedit": [
+  "Git编辑器配置",
+  "git config --get core.editor"
+ ],
+ "gitfirst": [
+  "初始提交哈希",
+  "git rev-list --max-parents=0 HEAD"
+ ],
+ "gitignore": [
+  "Git忽略文件内容",
+  "cat .gitignore"
+ ],
+ "sleepstate": [
+  "当前节能设置",
+  "pmset -g"
+ ],
+ "powerlog": [
+  "电池和电源状态",
+  "pmset -g ps"
+ ],
+ "netsock": [
+  "本机网络套接字统计",
+  "netstat -s"
+ ],
+ "ip6list": [
+  "本机IPv6地址",
+  "ifconfig | awk '$1==\"inet6\" {print $2}'"
+ ],
+ "dnsnames": [
+  "DNS服务器地址清单",
+  "scutil --dns | awk '/nameserver\\[/ {print $3}' | sort -u"
+ ],
+ "sysuptime": [
+  "最近开机记录",
+  "last reboot | head -n 10"
+ ],
+ "lastusers": [
+  "近期登录记录",
+  "last -10"
+ ],
+ "tzutc": [
+  "UTC日期",
+  "date -u +%F"
+ ],
+ "dateiso": [
+  "今天日期",
+  "date +%F"
+ ],
+ "monthday": [
+  "今天星期几",
+  "date +%A"
+ ],
+ "unixms": [
+  "Unix毫秒时间戳",
+  "perl -MTime::HiRes=time -e 'printf \"%.0f\\n\", time()*1000'"
+ ],
+ "xcodecli": [
+  "Xcode命令行工具目录",
+  "xcode-select -p"
+ ],
+ "brewout": [
+  "Homebrew可更新包",
+  "brew outdated"
+ ],
+ "brewdep": [
+  "Homebrew依赖缺失",
+  "brew missing"
+ ],
+ "dockerctx": [
+  "当前Docker上下文",
+  "docker context show"
+ ],
+ "kubecontext": [
+  "Kubernetes当前上下文",
+  "kubectl config current-context"
+ ],
+ "dockercompose": [
+  "Compose项目清单",
+  "docker compose ls"
+ ],
+ "shelljobs": [
+  "当前Shell后台任务",
+  "jobs -l"
+ ],
+ "terminalcolor": [
+  "终端支持颜色数",
+  "tput colors"
+ ],
+ "termrows": [
+  "终端行数",
+  "tput lines"
+ ],
+ "termcols": [
+  "终端列数",
+  "tput cols"
+ ],
+ "processparent": [
+  "当前Shell父进程",
+  "ps -p $PPID -o pid,comm"
+ ],
+ "cpufamily": [
+  "CPU家族标识",
+  "sysctl -n hw.cpufamily"
+ ],
+ "pageswap": [
+  "内存分页概况",
+  "vm_stat | head -n 10"
+ ],
+ "memfree": [
+  "当前空闲内存页",
+  "vm_stat | grep 'Pages free'"
+ ],
+ "fileformats": [
+  "文件扩展名分布",
+  "find . -type f -print0 | perl -0ne 'chomp; s{^.*/}{}s; $c{/^.+[.]([^.]+)$/s ? lc($1) : \"(无扩展名)\"}++; END { print \"$c{$_}\\t$_\\n\" for sort keys %c }'"
+ ],
+ "diskusage": [
+  "目录占用排行",
+  "du -kd 1 . | sort -nr"
+ ],
+ "fileshidden": [
+  "递归查找隐藏文件",
+  "find . -type f -name '.*'"
+ ],
+ "dirhidden": [
+  "递归查找隐藏目录",
+  "find . -mindepth 1 -type d -name '.*'"
+ ],
+ "dylibs": [
+  "动态库文件清单",
+  "find . -type f -name '*.dylib'"
+ ],
+ "pyprojects": [
+  "Python项目配置文件",
+  "find . -type f -name pyproject.toml"
+ ],
+ "jsprojects": [
+  "Node项目清单文件",
+  "find . -type f -name package.json"
+ ],
+ "rustprojects": [
+  "Rust项目清单文件",
+  "find . -type f -name Cargo.toml"
+ ]
+}

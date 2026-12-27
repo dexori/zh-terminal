@@ -1,0 +1,220 @@
+清理超过1天的brew缓存	find "$(brew --cache)" -type f -mtime +1d -print	find "$(brew --cache)" -type f -mtime +1d -print	ok
+查看最近1天的brew缓存	find "$(brew --cache)" -type f -mtime -1d -print	find "$(brew --cache)" -type f -mtime -1d -print	ok
+请帮我查一下1天以前的brew缓存	find "$(brew --cache)" -type f -mtime +1d -print	find "$(brew --cache)" -type f -mtime +1d -print	ok
+把1天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +1d -print	find "$(brew --cache)" -type f -mtime +1d -print	ok
+清理超过3天的brew缓存	find "$(brew --cache)" -type f -mtime +3d -print	find "$(brew --cache)" -type f -mtime +3d -print	ok
+查看最近3天的brew缓存	find "$(brew --cache)" -type f -mtime -3d -print	find "$(brew --cache)" -type f -mtime -3d -print	ok
+请帮我查一下3天以前的brew缓存	find "$(brew --cache)" -type f -mtime +3d -print	find "$(brew --cache)" -type f -mtime +3d -print	ok
+把3天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +3d -print	find "$(brew --cache)" -type f -mtime +3d -print	ok
+清理超过7天的brew缓存	find "$(brew --cache)" -type f -mtime +7d -print	find "$(brew --cache)" -type f -mtime +7d -print	ok
+查看最近7天的brew缓存	find "$(brew --cache)" -type f -mtime -7d -print	find "$(brew --cache)" -type f -mtime -7d -print	ok
+请帮我查一下7天以前的brew缓存	find "$(brew --cache)" -type f -mtime +7d -print	find "$(brew --cache)" -type f -mtime +7d -print	ok
+把7天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +7d -print	find "$(brew --cache)" -type f -mtime +7d -print	ok
+清理超过14天的brew缓存	find "$(brew --cache)" -type f -mtime +14d -print	find "$(brew --cache)" -type f -mtime +14d -print	ok
+查看最近14天的brew缓存	find "$(brew --cache)" -type f -mtime -14d -print	find "$(brew --cache)" -type f -mtime -14d -print	ok
+请帮我查一下14天以前的brew缓存	find "$(brew --cache)" -type f -mtime +14d -print	find "$(brew --cache)" -type f -mtime +14d -print	ok
+把14天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +14d -print	find "$(brew --cache)" -type f -mtime +14d -print	ok
+清理超过30天的brew缓存	find "$(brew --cache)" -type f -mtime +30d -print	find "$(brew --cache)" -type f -mtime +30d -print	ok
+查看最近30天的brew缓存	find "$(brew --cache)" -type f -mtime -30d -print	find "$(brew --cache)" -type f -mtime -30d -print	ok
+请帮我查一下30天以前的brew缓存	find "$(brew --cache)" -type f -mtime +30d -print	find "$(brew --cache)" -type f -mtime +30d -print	ok
+把30天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +30d -print	find "$(brew --cache)" -type f -mtime +30d -print	ok
+清理超过60天的brew缓存	find "$(brew --cache)" -type f -mtime +60d -print	find "$(brew --cache)" -type f -mtime +60d -print	ok
+查看最近60天的brew缓存	find "$(brew --cache)" -type f -mtime -60d -print	find "$(brew --cache)" -type f -mtime -60d -print	ok
+请帮我查一下60天以前的brew缓存	find "$(brew --cache)" -type f -mtime +60d -print	find "$(brew --cache)" -type f -mtime +60d -print	ok
+把60天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +60d -print	find "$(brew --cache)" -type f -mtime +60d -print	ok
+清理超过120天的brew缓存	find "$(brew --cache)" -type f -mtime +120d -print	find "$(brew --cache)" -type f -mtime +120d -print	ok
+查看最近120天的brew缓存	find "$(brew --cache)" -type f -mtime -120d -print	find "$(brew --cache)" -type f -mtime -120d -print	ok
+请帮我查一下120天以前的brew缓存	find "$(brew --cache)" -type f -mtime +120d -print	find "$(brew --cache)" -type f -mtime +120d -print	ok
+把120天前的brew缓存清理掉	find "$(brew --cache)" -type f -mtime +120d -print	find "$(brew --cache)" -type f -mtime +120d -print	ok
+清理超过1天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +1d -print	find "$(brew --cache)" -type f -mtime +1d -print	ok
+查看最近1天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -1d -print	find "$(brew --cache)" -type f -mtime -1d -print	ok
+请帮我查一下1天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +1d -print	find "$(brew --cache)" -type f -mtime +1d -print	ok
+把1天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +1d -print	find "$(brew --cache)" -type f -mtime +1d -print	ok
+清理超过3天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +3d -print	find "$(brew --cache)" -type f -mtime +3d -print	ok
+查看最近3天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -3d -print	find "$(brew --cache)" -type f -mtime -3d -print	ok
+请帮我查一下3天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +3d -print	find "$(brew --cache)" -type f -mtime +3d -print	ok
+把3天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +3d -print	find "$(brew --cache)" -type f -mtime +3d -print	ok
+清理超过7天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +7d -print	find "$(brew --cache)" -type f -mtime +7d -print	ok
+查看最近7天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -7d -print	find "$(brew --cache)" -type f -mtime -7d -print	ok
+请帮我查一下7天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +7d -print	find "$(brew --cache)" -type f -mtime +7d -print	ok
+把7天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +7d -print	find "$(brew --cache)" -type f -mtime +7d -print	ok
+清理超过14天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +14d -print	find "$(brew --cache)" -type f -mtime +14d -print	ok
+查看最近14天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -14d -print	find "$(brew --cache)" -type f -mtime -14d -print	ok
+请帮我查一下14天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +14d -print	find "$(brew --cache)" -type f -mtime +14d -print	ok
+把14天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +14d -print	find "$(brew --cache)" -type f -mtime +14d -print	ok
+清理超过30天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +30d -print	find "$(brew --cache)" -type f -mtime +30d -print	ok
+查看最近30天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -30d -print	find "$(brew --cache)" -type f -mtime -30d -print	ok
+请帮我查一下30天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +30d -print	find "$(brew --cache)" -type f -mtime +30d -print	ok
+把30天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +30d -print	find "$(brew --cache)" -type f -mtime +30d -print	ok
+清理超过60天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +60d -print	find "$(brew --cache)" -type f -mtime +60d -print	ok
+查看最近60天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -60d -print	find "$(brew --cache)" -type f -mtime -60d -print	ok
+请帮我查一下60天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +60d -print	find "$(brew --cache)" -type f -mtime +60d -print	ok
+把60天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +60d -print	find "$(brew --cache)" -type f -mtime +60d -print	ok
+清理超过120天的Homebrew缓存	find "$(brew --cache)" -type f -mtime +120d -print	find "$(brew --cache)" -type f -mtime +120d -print	ok
+查看最近120天的Homebrew缓存	find "$(brew --cache)" -type f -mtime -120d -print	find "$(brew --cache)" -type f -mtime -120d -print	ok
+请帮我查一下120天以前的Homebrew缓存	find "$(brew --cache)" -type f -mtime +120d -print	find "$(brew --cache)" -type f -mtime +120d -print	ok
+把120天前的Homebrew缓存清理掉	find "$(brew --cache)" -type f -mtime +120d -print	find "$(brew --cache)" -type f -mtime +120d -print	ok
+清理超过1天的npm缓存	find "$(npm config get cache)" -type f -mtime +1d -print	find "$(npm config get cache)" -type f -mtime +1d -print	ok
+查看最近1天的npm缓存	find "$(npm config get cache)" -type f -mtime -1d -print	find "$(npm config get cache)" -type f -mtime -1d -print	ok
+请帮我查一下1天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +1d -print	find "$(npm config get cache)" -type f -mtime +1d -print	ok
+把1天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +1d -print	find "$(npm config get cache)" -type f -mtime +1d -print	ok
+清理超过3天的npm缓存	find "$(npm config get cache)" -type f -mtime +3d -print	find "$(npm config get cache)" -type f -mtime +3d -print	ok
+查看最近3天的npm缓存	find "$(npm config get cache)" -type f -mtime -3d -print	find "$(npm config get cache)" -type f -mtime -3d -print	ok
+请帮我查一下3天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +3d -print	find "$(npm config get cache)" -type f -mtime +3d -print	ok
+把3天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +3d -print	find "$(npm config get cache)" -type f -mtime +3d -print	ok
+清理超过7天的npm缓存	find "$(npm config get cache)" -type f -mtime +7d -print	find "$(npm config get cache)" -type f -mtime +7d -print	ok
+查看最近7天的npm缓存	find "$(npm config get cache)" -type f -mtime -7d -print	find "$(npm config get cache)" -type f -mtime -7d -print	ok
+请帮我查一下7天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +7d -print	find "$(npm config get cache)" -type f -mtime +7d -print	ok
+把7天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +7d -print	find "$(npm config get cache)" -type f -mtime +7d -print	ok
+清理超过14天的npm缓存	find "$(npm config get cache)" -type f -mtime +14d -print	find "$(npm config get cache)" -type f -mtime +14d -print	ok
+查看最近14天的npm缓存	find "$(npm config get cache)" -type f -mtime -14d -print	find "$(npm config get cache)" -type f -mtime -14d -print	ok
+请帮我查一下14天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +14d -print	find "$(npm config get cache)" -type f -mtime +14d -print	ok
+把14天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +14d -print	find "$(npm config get cache)" -type f -mtime +14d -print	ok
+清理超过30天的npm缓存	find "$(npm config get cache)" -type f -mtime +30d -print	find "$(npm config get cache)" -type f -mtime +30d -print	ok
+查看最近30天的npm缓存	find "$(npm config get cache)" -type f -mtime -30d -print	find "$(npm config get cache)" -type f -mtime -30d -print	ok
+请帮我查一下30天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +30d -print	find "$(npm config get cache)" -type f -mtime +30d -print	ok
+把30天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +30d -print	find "$(npm config get cache)" -type f -mtime +30d -print	ok
+清理超过60天的npm缓存	find "$(npm config get cache)" -type f -mtime +60d -print	find "$(npm config get cache)" -type f -mtime +60d -print	ok
+查看最近60天的npm缓存	find "$(npm config get cache)" -type f -mtime -60d -print	find "$(npm config get cache)" -type f -mtime -60d -print	ok
+请帮我查一下60天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +60d -print	find "$(npm config get cache)" -type f -mtime +60d -print	ok
+把60天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +60d -print	find "$(npm config get cache)" -type f -mtime +60d -print	ok
+清理超过120天的npm缓存	find "$(npm config get cache)" -type f -mtime +120d -print	find "$(npm config get cache)" -type f -mtime +120d -print	ok
+查看最近120天的npm缓存	find "$(npm config get cache)" -type f -mtime -120d -print	find "$(npm config get cache)" -type f -mtime -120d -print	ok
+请帮我查一下120天以前的npm缓存	find "$(npm config get cache)" -type f -mtime +120d -print	find "$(npm config get cache)" -type f -mtime +120d -print	ok
+把120天前的npm缓存清理掉	find "$(npm config get cache)" -type f -mtime +120d -print	find "$(npm config get cache)" -type f -mtime +120d -print	ok
+清理超过1天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +1d -print	find "$(python3 -m pip cache dir)" -type f -mtime +1d -print	ok
+查看最近1天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -1d -print	find "$(python3 -m pip cache dir)" -type f -mtime -1d -print	ok
+请帮我查一下1天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +1d -print	find "$(python3 -m pip cache dir)" -type f -mtime +1d -print	ok
+把1天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +1d -print	find "$(python3 -m pip cache dir)" -type f -mtime +1d -print	ok
+清理超过3天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +3d -print	find "$(python3 -m pip cache dir)" -type f -mtime +3d -print	ok
+查看最近3天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -3d -print	find "$(python3 -m pip cache dir)" -type f -mtime -3d -print	ok
+请帮我查一下3天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +3d -print	find "$(python3 -m pip cache dir)" -type f -mtime +3d -print	ok
+把3天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +3d -print	find "$(python3 -m pip cache dir)" -type f -mtime +3d -print	ok
+清理超过7天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	ok
+查看最近7天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -7d -print	find "$(python3 -m pip cache dir)" -type f -mtime -7d -print	ok
+请帮我查一下7天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	ok
+把7天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	ok
+清理超过14天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +14d -print	find "$(python3 -m pip cache dir)" -type f -mtime +14d -print	ok
+查看最近14天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -14d -print	find "$(python3 -m pip cache dir)" -type f -mtime -14d -print	ok
+请帮我查一下14天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +14d -print	find "$(python3 -m pip cache dir)" -type f -mtime +14d -print	ok
+把14天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +14d -print	find "$(python3 -m pip cache dir)" -type f -mtime +14d -print	ok
+清理超过30天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +30d -print	find "$(python3 -m pip cache dir)" -type f -mtime +30d -print	ok
+查看最近30天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -30d -print	find "$(python3 -m pip cache dir)" -type f -mtime -30d -print	ok
+请帮我查一下30天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +30d -print	find "$(python3 -m pip cache dir)" -type f -mtime +30d -print	ok
+把30天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +30d -print	find "$(python3 -m pip cache dir)" -type f -mtime +30d -print	ok
+清理超过60天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +60d -print	find "$(python3 -m pip cache dir)" -type f -mtime +60d -print	ok
+查看最近60天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -60d -print	find "$(python3 -m pip cache dir)" -type f -mtime -60d -print	ok
+请帮我查一下60天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +60d -print	find "$(python3 -m pip cache dir)" -type f -mtime +60d -print	ok
+把60天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +60d -print	find "$(python3 -m pip cache dir)" -type f -mtime +60d -print	ok
+清理超过120天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +120d -print	find "$(python3 -m pip cache dir)" -type f -mtime +120d -print	ok
+查看最近120天的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime -120d -print	find "$(python3 -m pip cache dir)" -type f -mtime -120d -print	ok
+请帮我查一下120天以前的pip缓存	find "$(python3 -m pip cache dir)" -type f -mtime +120d -print	find "$(python3 -m pip cache dir)" -type f -mtime +120d -print	ok
+把120天前的pip缓存清理掉	find "$(python3 -m pip cache dir)" -type f -mtime +120d -print	find "$(python3 -m pip cache dir)" -type f -mtime +120d -print	ok
+清理超过1天的用户缓存	find ~/Library/Caches -type f -mtime +1d -print	find ~/Library/Caches -type f -mtime +1d -print	ok
+查看最近1天的用户缓存	find ~/Library/Caches -type f -mtime -1d -print	find ~/Library/Caches -type f -mtime -1d -print	ok
+请帮我查一下1天以前的用户缓存	find ~/Library/Caches -type f -mtime +1d -print	find ~/Library/Caches -type f -mtime +1d -print	ok
+把1天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +1d -print	find ~/Library/Caches -type f -mtime +1d -print	ok
+清理超过3天的用户缓存	find ~/Library/Caches -type f -mtime +3d -print	find ~/Library/Caches -type f -mtime +3d -print	ok
+查看最近3天的用户缓存	find ~/Library/Caches -type f -mtime -3d -print	find ~/Library/Caches -type f -mtime -3d -print	ok
+请帮我查一下3天以前的用户缓存	find ~/Library/Caches -type f -mtime +3d -print	find ~/Library/Caches -type f -mtime +3d -print	ok
+把3天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +3d -print	find ~/Library/Caches -type f -mtime +3d -print	ok
+清理超过7天的用户缓存	find ~/Library/Caches -type f -mtime +7d -print	find ~/Library/Caches -type f -mtime +7d -print	ok
+查看最近7天的用户缓存	find ~/Library/Caches -type f -mtime -7d -print	find ~/Library/Caches -type f -mtime -7d -print	ok
+请帮我查一下7天以前的用户缓存	find ~/Library/Caches -type f -mtime +7d -print	find ~/Library/Caches -type f -mtime +7d -print	ok
+把7天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +7d -print	find ~/Library/Caches -type f -mtime +7d -print	ok
+清理超过14天的用户缓存	find ~/Library/Caches -type f -mtime +14d -print	find ~/Library/Caches -type f -mtime +14d -print	ok
+查看最近14天的用户缓存	find ~/Library/Caches -type f -mtime -14d -print	find ~/Library/Caches -type f -mtime -14d -print	ok
+请帮我查一下14天以前的用户缓存	find ~/Library/Caches -type f -mtime +14d -print	find ~/Library/Caches -type f -mtime +14d -print	ok
+把14天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +14d -print	find ~/Library/Caches -type f -mtime +14d -print	ok
+清理超过30天的用户缓存	find ~/Library/Caches -type f -mtime +30d -print	find ~/Library/Caches -type f -mtime +30d -print	ok
+查看最近30天的用户缓存	find ~/Library/Caches -type f -mtime -30d -print	find ~/Library/Caches -type f -mtime -30d -print	ok
+请帮我查一下30天以前的用户缓存	find ~/Library/Caches -type f -mtime +30d -print	find ~/Library/Caches -type f -mtime +30d -print	ok
+把30天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +30d -print	find ~/Library/Caches -type f -mtime +30d -print	ok
+清理超过60天的用户缓存	find ~/Library/Caches -type f -mtime +60d -print	find ~/Library/Caches -type f -mtime +60d -print	ok
+查看最近60天的用户缓存	find ~/Library/Caches -type f -mtime -60d -print	find ~/Library/Caches -type f -mtime -60d -print	ok
+请帮我查一下60天以前的用户缓存	find ~/Library/Caches -type f -mtime +60d -print	find ~/Library/Caches -type f -mtime +60d -print	ok
+把60天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +60d -print	find ~/Library/Caches -type f -mtime +60d -print	ok
+清理超过120天的用户缓存	find ~/Library/Caches -type f -mtime +120d -print	find ~/Library/Caches -type f -mtime +120d -print	ok
+查看最近120天的用户缓存	find ~/Library/Caches -type f -mtime -120d -print	find ~/Library/Caches -type f -mtime -120d -print	ok
+请帮我查一下120天以前的用户缓存	find ~/Library/Caches -type f -mtime +120d -print	find ~/Library/Caches -type f -mtime +120d -print	ok
+把120天前的用户缓存清理掉	find ~/Library/Caches -type f -mtime +120d -print	find ~/Library/Caches -type f -mtime +120d -print	ok
+统计最近1天的git提交	git rev-list --count --since="1 days ago" HEAD	git rev-list --count --since="1 days ago" HEAD	ok
+看看过去1天的合并提交	git --no-pager log --oneline --merges --since="1 days ago"	git --no-pager log --oneline --merges --since="1 days ago"	ok
+统计最近1小时的git提交	git rev-list --count --since="1 hours ago" HEAD	git rev-list --count --since="1 hours ago" HEAD	ok
+看看过去1小时的合并提交	git --no-pager log --oneline --merges --since="1 hours ago"	git --no-pager log --oneline --merges --since="1 hours ago"	ok
+统计最近1周的git提交	git rev-list --count --since="1 weeks ago" HEAD	git rev-list --count --since="1 weeks ago" HEAD	ok
+看看过去1周的合并提交	git --no-pager log --oneline --merges --since="1 weeks ago"	git --no-pager log --oneline --merges --since="1 weeks ago"	ok
+统计最近1个月的git提交	git rev-list --count --since="1 months ago" HEAD	git rev-list --count --since="1 months ago" HEAD	ok
+看看过去1个月的合并提交	git --no-pager log --oneline --merges --since="1 months ago"	git --no-pager log --oneline --merges --since="1 months ago"	ok
+统计最近3天的git提交	git rev-list --count --since="3 days ago" HEAD	git rev-list --count --since="3 days ago" HEAD	ok
+看看过去3天的合并提交	git --no-pager log --oneline --merges --since="3 days ago"	git --no-pager log --oneline --merges --since="3 days ago"	ok
+统计最近3小时的git提交	git rev-list --count --since="3 hours ago" HEAD	git rev-list --count --since="3 hours ago" HEAD	ok
+看看过去3小时的合并提交	git --no-pager log --oneline --merges --since="3 hours ago"	git --no-pager log --oneline --merges --since="3 hours ago"	ok
+统计最近3周的git提交	git rev-list --count --since="3 weeks ago" HEAD	git rev-list --count --since="3 weeks ago" HEAD	ok
+看看过去3周的合并提交	git --no-pager log --oneline --merges --since="3 weeks ago"	git --no-pager log --oneline --merges --since="3 weeks ago"	ok
+统计最近3个月的git提交	git rev-list --count --since="3 months ago" HEAD	git rev-list --count --since="3 months ago" HEAD	ok
+看看过去3个月的合并提交	git --no-pager log --oneline --merges --since="3 months ago"	git --no-pager log --oneline --merges --since="3 months ago"	ok
+统计最近7天的git提交	git rev-list --count --since="7 days ago" HEAD	git rev-list --count --since="7 days ago" HEAD	ok
+看看过去7天的合并提交	git --no-pager log --oneline --merges --since="7 days ago"	git --no-pager log --oneline --merges --since="7 days ago"	ok
+统计最近7小时的git提交	git rev-list --count --since="7 hours ago" HEAD	git rev-list --count --since="7 hours ago" HEAD	ok
+看看过去7小时的合并提交	git --no-pager log --oneline --merges --since="7 hours ago"	git --no-pager log --oneline --merges --since="7 hours ago"	ok
+统计最近7周的git提交	git rev-list --count --since="7 weeks ago" HEAD	git rev-list --count --since="7 weeks ago" HEAD	ok
+看看过去7周的合并提交	git --no-pager log --oneline --merges --since="7 weeks ago"	git --no-pager log --oneline --merges --since="7 weeks ago"	ok
+统计最近7个月的git提交	git rev-list --count --since="7 months ago" HEAD	git rev-list --count --since="7 months ago" HEAD	ok
+看看过去7个月的合并提交	git --no-pager log --oneline --merges --since="7 months ago"	git --no-pager log --oneline --merges --since="7 months ago"	ok
+统计最近14天的git提交	git rev-list --count --since="14 days ago" HEAD	git rev-list --count --since="14 days ago" HEAD	ok
+看看过去14天的合并提交	git --no-pager log --oneline --merges --since="14 days ago"	git --no-pager log --oneline --merges --since="14 days ago"	ok
+统计最近14小时的git提交	git rev-list --count --since="14 hours ago" HEAD	git rev-list --count --since="14 hours ago" HEAD	ok
+看看过去14小时的合并提交	git --no-pager log --oneline --merges --since="14 hours ago"	git --no-pager log --oneline --merges --since="14 hours ago"	ok
+统计最近14周的git提交	git rev-list --count --since="14 weeks ago" HEAD	git rev-list --count --since="14 weeks ago" HEAD	ok
+看看过去14周的合并提交	git --no-pager log --oneline --merges --since="14 weeks ago"	git --no-pager log --oneline --merges --since="14 weeks ago"	ok
+统计最近14个月的git提交	git rev-list --count --since="14 months ago" HEAD	git rev-list --count --since="14 months ago" HEAD	ok
+看看过去14个月的合并提交	git --no-pager log --oneline --merges --since="14 months ago"	git --no-pager log --oneline --merges --since="14 months ago"	ok
+统计最近30天的git提交	git rev-list --count --since="30 days ago" HEAD	git rev-list --count --since="30 days ago" HEAD	ok
+看看过去30天的合并提交	git --no-pager log --oneline --merges --since="30 days ago"	git --no-pager log --oneline --merges --since="30 days ago"	ok
+统计最近30小时的git提交	git rev-list --count --since="30 hours ago" HEAD	git rev-list --count --since="30 hours ago" HEAD	ok
+看看过去30小时的合并提交	git --no-pager log --oneline --merges --since="30 hours ago"	git --no-pager log --oneline --merges --since="30 hours ago"	ok
+统计最近30周的git提交	git rev-list --count --since="30 weeks ago" HEAD	git rev-list --count --since="30 weeks ago" HEAD	ok
+看看过去30周的合并提交	git --no-pager log --oneline --merges --since="30 weeks ago"	git --no-pager log --oneline --merges --since="30 weeks ago"	ok
+统计最近30个月的git提交	git rev-list --count --since="30 months ago" HEAD	git rev-list --count --since="30 months ago" HEAD	ok
+看看过去30个月的合并提交	git --no-pager log --oneline --merges --since="30 months ago"	git --no-pager log --oneline --merges --since="30 months ago"	ok
+统计最近60天的git提交	git rev-list --count --since="60 days ago" HEAD	git rev-list --count --since="60 days ago" HEAD	ok
+看看过去60天的合并提交	git --no-pager log --oneline --merges --since="60 days ago"	git --no-pager log --oneline --merges --since="60 days ago"	ok
+统计最近60小时的git提交	git rev-list --count --since="60 hours ago" HEAD	git rev-list --count --since="60 hours ago" HEAD	ok
+看看过去60小时的合并提交	git --no-pager log --oneline --merges --since="60 hours ago"	git --no-pager log --oneline --merges --since="60 hours ago"	ok
+统计最近60周的git提交	git rev-list --count --since="60 weeks ago" HEAD	git rev-list --count --since="60 weeks ago" HEAD	ok
+看看过去60周的合并提交	git --no-pager log --oneline --merges --since="60 weeks ago"	git --no-pager log --oneline --merges --since="60 weeks ago"	ok
+统计最近60个月的git提交	git rev-list --count --since="60 months ago" HEAD	git rev-list --count --since="60 months ago" HEAD	ok
+看看过去60个月的合并提交	git --no-pager log --oneline --merges --since="60 months ago"	git --no-pager log --oneline --merges --since="60 months ago"	ok
+统计最近120天的git提交	git rev-list --count --since="120 days ago" HEAD	git rev-list --count --since="120 days ago" HEAD	ok
+看看过去120天的合并提交	git --no-pager log --oneline --merges --since="120 days ago"	git --no-pager log --oneline --merges --since="120 days ago"	ok
+统计最近120小时的git提交	git rev-list --count --since="120 hours ago" HEAD	git rev-list --count --since="120 hours ago" HEAD	ok
+看看过去120小时的合并提交	git --no-pager log --oneline --merges --since="120 hours ago"	git --no-pager log --oneline --merges --since="120 hours ago"	ok
+统计最近120周的git提交	git rev-list --count --since="120 weeks ago" HEAD	git rev-list --count --since="120 weeks ago" HEAD	ok
+看看过去120周的合并提交	git --no-pager log --oneline --merges --since="120 weeks ago"	git --no-pager log --oneline --merges --since="120 weeks ago"	ok
+统计最近120个月的git提交	git rev-list --count --since="120 months ago" HEAD	git rev-list --count --since="120 months ago" HEAD	ok
+看看过去120个月的合并提交	git --no-pager log --oneline --merges --since="120 months ago"	git --no-pager log --oneline --merges --since="120 months ago"	ok
+清理30天的云端缓存	?云服务名	ASK 请补充云服务名和缓存位置。要查30天以前的，还是最近30天的？	ok
+清理三十天的云端缓存	?云服务名	ASK 请补充云服务名和缓存位置。要查三十天以前的，还是最近三十天的？	ok
+清理缓存	?哪个应用	ASK 请写明哪个应用或目录的缓存。可以先查占用，或指定要列出多少天以前的文件。	ok
+清理三十天的pip缓存	?时间范围	ASK 请说明时间范围，是早于三十天，还是最近三十天？	ok
+清理日志	?目录	ASK 请注明要检查的目录、文件类型和时间范围。可先列出匹配项。	ok
+备份这个项目	?目标文件名	ASK 请补充源文件或目录、目标文件名和格式，例如“把项目目录打包成 backup.zip”。	ok
+更新软件	?工具名	ASK 请注明工具名和包管理器，或说明要处理哪个项目的依赖。	ok
+下载一个文件	?HTTPS	ASK 请在“下载”后加含文件名的 HTTPS 直链。若是安装软件，请写明工具名称和包管理器。	ok
+帮我找找重复文件	?重复	ASK 要按文件名还是文件内容判断重复？请说明搜索目录和是否包含子目录。	ok
+不要清空缓存	?否定	ASK 检测到否定或取消要求，已保留原文。若只想查询，请写明要查看的对象。	ok
+不要清理一个月前的目录	?否定	ASK 检测到否定或取消要求，已保留原文。若只想查询，请写明要查看的对象。	ok
+清理缓存然后关闭电脑	?多个操作	ASK 这里有多个操作或附加限制。请先单独说明要检查的目标和筛选条件。	ok
+清理30天前的pip缓存;echo x	?多个操作	ASK 这里有多个操作或附加限制。请先单独说明要检查的目标和筛选条件。	ok
+查询pip缓存下面超过七天的文件	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	find "$(python3 -m pip cache dir)" -type f -mtime +7d -print	ok
+清理Git未跟踪文件	git ls-files --others --exclude-standard	git ls-files --others --exclude-standard	ok
+清理当前目录下30天之前的日志文件	find . -type f -mtime +30d -iname '*.log' -print	find . -type f -mtime +30d -iname '*.log' -print	ok
+查一下最近七次合并提交	git --no-pager log -7 --merges --oneline	git --no-pager log -7 --merges --oneline	ok
+看看pip缓存有多大	du -sh "$(python3 -m pip cache dir)"	du -sh "$(python3 -m pip cache dir)"	ok
+把当前目录下所有普通文件按扩展名分组计数	~perl	find . -type f -print0 | perl -0ne 'chomp; s{^.*/}{}s; $count{/^.+[.]([^.]+)$/s ? lc($1) : "(无扩展名)"}++; END { print "$count{$_}\t$_\n" for sort keys %count }'	ok
+清理pip缓存	du -sh "$(python3 -m pip cache dir)"	du -sh "$(python3 -m pip cache dir)"	ok
+统计当前目录下的全部视频时长	-	-	ok
+列出过期的docker镜像	-	-	ok
+看一下系统垃圾	-	-	ok
+清理token缓存	-	-	ok
