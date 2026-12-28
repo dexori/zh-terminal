@@ -10,7 +10,7 @@
 
 ## 它需要什么环境？
 
-当前公开版针对 macOS 和 Zsh，需要本机已经登录 Codex CLI。Linux、Windows 和其他 Agent 后端暂不作为 V1.0 的兼容承诺。
+当前公开版针对 macOS 和 Zsh。一键安装需要系统 Python 3.8 或更高版本。本机补全无需登录 Codex，使用 Agent 时需要安装并登录 Codex CLI。Linux、Windows 和其他 Agent 后端暂不作为 V1.0 的兼容承诺。
 
 ## 36/95 是不是命中率？
 
