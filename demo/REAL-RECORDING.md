@@ -1,37 +1,20 @@
-# 真实终端录屏
+# 录制终端演示
 
-仓库里的 `media/demo.mp4` 是一段真实的 macOS 终端录屏。需要重新录制时，可以按下面的脚本录一段 18–20 秒的视频。画面来自本机终端，输入内容使用平时常见的中文说法，不需要配音。
+当前的 [GIF](../media/demo.gif) 和 [MP4](../media/demo.mp4) 节选自 Skydive 录制的 macOS 终端。原片的两个片段分别从 28.04 秒和 40.65 秒开始，长度为 6.60 秒和 9 秒。
 
-## 录制前
+## 重录
 
-新开一个终端窗口，进入一个没有私人文件的演示目录。推荐使用 `/tmp/zh-terminal-demo`。仓库已经提供了准备和演示脚本 `demo/run-real-demo.zsh`，也可以手动执行下面的准备命令：
+1. 打开新的 Zsh 窗口，执行 `source ~/.config/zsh/chinese-command.zsh`。切换到没有私人文件的演示目录，清屏。
+2. 只录制终端窗口。逐句输入下表中的中文，等行内提示出现，按 Tab 采纳。停一下，让观众看清命令，再按回车。
+3. 第一组结束后清屏。第二组使用了录制机器上的扩展。若本机缺少相关建议，可在 Git 仓库中演示「查看当前 Git 分支」和「查看当前 Git 状态」。
+4. 导出前逐帧检查窗口标题、用户名、文件路径和终端历史。用相同剪辑生成 `media/demo.gif` 和 `media/demo.mp4`，再选一帧同时包含中文和建议的画面作为 `media/demo-poster.png`。
 
-```zsh
-mkdir -p /tmp/zh-terminal-demo
-cd /tmp/zh-terminal-demo
-printf 'hello\n' > notes.txt
-printf 'print("hello")\n' > app.py
-git init -q
-git add .
-git -c user.name=Demo -c user.email=demo@example.invalid commit -qm 'demo files'
-source ~/.config/zsh/chinese-command.zsh
-clear
-```
+| 输入 | 录屏中的命令 |
+| --- | --- |
+| 查看系统版本 | `sw_vers` |
+| 查看 Python 版本 | `python --version` |
+| 查看 Git 版本 | `git --version` |
+| 查看 CPU 架构 | `uname -m` |
+| 查看当前目录大小 | `du -sh .` |
 
-## 录制内容
-
-用 QuickTime Player 的“新建屏幕录制”，只框选终端窗口。运行 `zsh demo/run-real-demo.zsh`，每句输入之间停留一秒，让观众看清中文、命令和耗时。
-
-```text
-看一下当前 Git 分支
-当前目录有哪些文件
-查看当前 Git 状态
-```
-
-建议画面顺序如下：
-
-1. 第一段展示 `git branch --show-current` 和本机耗时
-2. 第二段展示 `ls -lah` 和本机耗时
-3. 第三段展示 `git status --short --branch` 和本机耗时
-
-录制完成后检查画面里没有真实用户名、路径、终端历史或凭据。把文件命名为 `real-terminal-demo.mp4`，再替换 `media/demo.mp4` 和封面图。
+`run-real-demo.zsh` 仅演示本机规则匹配。要测量交互式 Zsh 的 Tab 响应时间，使用 [measure-tab.py](measure-tab.py)。
