@@ -2,17 +2,19 @@
 
 在 macOS 终端里输入中文，按 <kbd>Tab</kbd> 补全命令。常用查询在本机就能匹配，无需等待模型回复。
 
+## 终端实录
+
+![在 macOS 终端用中文查询系统、Python 和 Git 版本，再查看 CPU 架构和目录大小](media/demo.gif)
+
+15.6 秒原速实录，动图在本页循环播放。最后两条查询用到了录制机器的本地扩展和语义匹配，新安装时可能没有相同的建议。
+
+## 补全后还能继续编辑
+
 ![输入「查看当前 Git 分支」，按 Tab 补全为 git branch --show-current](docs/assets/tab.jpg)
 
 按完 Tab，命令还在编辑行里。直接回车就能看到分支名，想复制到剪贴板就接上 `| pbcopy` 再回车。
 
 本机实测 100 次，从按下 Tab 到 Zsh 返回 `git branch --show-current`，中位耗时 **1.06 毫秒**。[查看测速方法和原始数据](docs/BENCHMARK.md)
-
-## 终端实录
-
-![在 macOS 终端用中文查询系统、Python 和 Git 版本，再查看 CPU 架构和目录大小](media/demo.gif)
-
-[下载 MP4](media/demo.mp4) · 15.6 秒，原速。最后两条查询用到了录制机器的本地扩展和语义匹配，新安装时可能没有相同的建议。
 
 ## 安装
 
